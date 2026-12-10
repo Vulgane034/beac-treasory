@@ -1,0 +1,259 @@
+{
+  "$defs": {
+    "ConstraintBreach": {
+      "additionalProperties": false,
+      "description": "Alerte ou dépassement détecté par rapport aux contraintes configurées.",
+      "properties": {
+        "code": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "breach"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "metric_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Metric Value"
+        },
+        "threshold_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Threshold Value"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message",
+        "metric_value",
+        "threshold_value"
+      ],
+      "title": "ConstraintBreach",
+      "type": "object"
+    },
+    "HorizonLiquidityPoint": {
+      "additionalProperties": false,
+      "description": "Point journalier ou d'échéance de la projection de liquidité.",
+      "properties": {
+        "horizon_day": {
+          "minimum": 0,
+          "title": "Horizon Day",
+          "type": "integer"
+        },
+        "projected_date": {
+          "format": "date",
+          "title": "Projected Date",
+          "type": "string"
+        },
+        "baseline_liquidity": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Liquidité projetée sans placement (FCFA)",
+          "title": "Baseline Liquidity"
+        },
+        "post_investment_liquidity": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Liquidité résiduelle après placement (FCFA)",
+          "title": "Post Investment Liquidity"
+        },
+        "cumulative_needs": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Besoins cumulés estimés (FCFA)",
+          "title": "Cumulative Needs"
+        }
+      },
+      "required": [
+        "horizon_day",
+        "projected_date",
+        "baseline_liquidity",
+        "post_investment_liquidity",
+        "cumulative_needs"
+      ],
+      "title": "HorizonLiquidityPoint",
+      "type": "object"
+    },
+    "InvestmentMetrics": {
+      "additionalProperties": false,
+      "description": "Indicateurs synthétiques d'un scénario de placement.",
+      "properties": {
+        "total_invested": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Total Invested"
+        },
+        "weighted_gross_yield_pct": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Weighted Gross Yield Pct"
+        },
+        "weighted_net_yield_pct": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Weighted Net Yield Pct"
+        },
+        "total_fees": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Total Fees"
+        },
+        "residual_liquidity_end_of_horizon": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "title": "Residual Liquidity End Of Horizon"
+        }
+      },
+      "required": [
+        "total_invested",
+        "weighted_gross_yield_pct",
+        "weighted_net_yield_pct",
+        "total_fees",
+        "residual_liquidity_end_of_horizon"
+      ],
+      "title": "InvestmentMetrics",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Contrat de sortie standard d'une simulation de scénario (§9.1).",
+  "properties": {
+    "scenario_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "liquidity_by_horizon": {
+      "items": {
+        "$ref": "#/$defs/HorizonLiquidityPoint"
+      },
+      "title": "Liquidity By Horizon",
+      "type": "array"
+    },
+    "investment_metrics": {
+      "$ref": "#/$defs/InvestmentMetrics"
+    },
+    "constraint_breaches": {
+      "items": {
+        "$ref": "#/$defs/ConstraintBreach"
+      },
+      "title": "Constraint Breaches",
+      "type": "array"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "calculation_version": {
+      "maxLength": 32,
+      "minLength": 1,
+      "title": "Calculation Version",
+      "type": "string"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "scenario_id",
+    "liquidity_by_horizon",
+    "investment_metrics",
+    "calculation_version",
+    "generated_at"
+  ],
+  "title": "ScenarioResult",
+  "type": "object"
+}

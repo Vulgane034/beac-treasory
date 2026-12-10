@@ -1,0 +1,38 @@
+{
+  "name": "sentinel-treasury-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cockpit SENTINEL TREASURY & ALM (liquidite, placements BTA/OTA, comparaison, fiche de decision)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint src --ext .ts,.tsx",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.0.2",
+    "@tanstack/react-query": "^5.62.3",
+    "recharts": "^2.13.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@types/react": "^18.3.14",
+    "@types/react-dom": "^18.3.2",
+    "tailwindcss": "^3.4.16",
+    "postcss": "^8.4.49",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.16.0",
+    "@typescript-eslint/eslint-plugin": "^8.17.0",
+    "@typescript-eslint/parser": "^8.17.0",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "prettier": "^3.4.1",
+    "vitest": "^2.1.6",
+    "@testing-library/react": "^16.1.0"
+  }
+}

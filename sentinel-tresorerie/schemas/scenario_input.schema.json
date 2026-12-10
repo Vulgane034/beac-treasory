@@ -1,0 +1,207 @@
+{
+  "$defs": {
+    "ExpectedFlowItem": {
+      "additionalProperties": false,
+      "description": "Flux net ou unitaire attendu sur l'horizon de prévision.",
+      "properties": {
+        "flow_date": {
+          "format": "date",
+          "title": "Flow Date",
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "inflow",
+            "outflow"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Montant en FCFA",
+          "title": "Amount"
+        },
+        "category": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Category",
+          "type": "string"
+        },
+        "certainty": {
+          "default": "behavioral",
+          "enum": [
+            "contractual",
+            "behavioral"
+          ],
+          "title": "Certainty",
+          "type": "string"
+        }
+      },
+      "required": [
+        "flow_date",
+        "direction",
+        "amount",
+        "category"
+      ],
+      "title": "ExpectedFlowItem",
+      "type": "object"
+    },
+    "ProposedInvestmentItem": {
+      "additionalProperties": false,
+      "description": "Option de placement BTA/OTA soumise à simulation.",
+      "properties": {
+        "instrument_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Instrument Id",
+          "type": "string"
+        },
+        "instrument_type": {
+          "enum": [
+            "BTA",
+            "OTA"
+          ],
+          "title": "Instrument Type",
+          "type": "string"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Montant investi en FCFA",
+          "title": "Amount"
+        },
+        "rate_pct": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "description": "Taux annuel en pourcentage (ex. 4.8)",
+          "title": "Rate Pct"
+        },
+        "tenor_days": {
+          "description": "Durée en jours",
+          "exclusiveMinimum": 0,
+          "title": "Tenor Days",
+          "type": "integer"
+        },
+        "fee_bps": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+              "type": "string"
+            }
+          ],
+          "default": "0",
+          "title": "Fee Bps"
+        }
+      },
+      "required": [
+        "instrument_id",
+        "instrument_type",
+        "amount",
+        "rate_pct",
+        "tenor_days"
+      ],
+      "title": "ProposedInvestmentItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Contrat d'entrée standard pour une simulation de scénario (§9.1).",
+  "properties": {
+    "scenario_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "as_of_date": {
+      "format": "date",
+      "title": "As Of Date",
+      "type": "string"
+    },
+    "currency": {
+      "const": "XAF",
+      "default": "XAF",
+      "title": "Currency",
+      "type": "string"
+    },
+    "available_liquidity": {
+      "anyOf": [
+        {
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+          "type": "string"
+        }
+      ],
+      "description": "Liquidité disponible en FCFA",
+      "title": "Available Liquidity"
+    },
+    "forecast_horizon_days": {
+      "exclusiveMinimum": 0,
+      "maximum": 3650,
+      "title": "Forecast Horizon Days",
+      "type": "integer"
+    },
+    "expected_flows": {
+      "items": {
+        "$ref": "#/$defs/ExpectedFlowItem"
+      },
+      "title": "Expected Flows",
+      "type": "array"
+    },
+    "proposed_investments": {
+      "items": {
+        "$ref": "#/$defs/ProposedInvestmentItem"
+      },
+      "title": "Proposed Investments",
+      "type": "array"
+    },
+    "constraints_version": {
+      "maxLength": 32,
+      "minLength": 1,
+      "title": "Constraints Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "scenario_id",
+    "as_of_date",
+    "available_liquidity",
+    "forecast_horizon_days",
+    "constraints_version"
+  ],
+  "title": "ScenarioInput",
+  "type": "object"
+}
