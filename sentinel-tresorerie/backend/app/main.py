@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from backend.app.api.router import router as api_v1_router
 from backend.app.api.schemas import HealthResponse
 from backend.app.core.config import Settings, get_settings
+from backend.app.decision import BriefStore
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -19,6 +20,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         ),
     )
 
+    application.state.brief_store = BriefStore()
     application.add_middleware(
         CORSMiddleware,
         allow_origins=cfg.cors_origins,

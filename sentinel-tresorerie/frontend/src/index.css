@@ -1,3 +1,132 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  --canvas: #f8f5fb;
+  --surface: #ffffff;
+  --ink: #2a1040;
+  --muted: #654f7b;
+  --line: #e6dbf1;
+  --side: #3f1569;
+  --side-active: #5c2a92;
+  --brand: #4b1d7a;
+  --on-brand: #ffffff;
+  --tint: #f3ecfa;
+  --tint-strong: #e3d6f4;
+  --reference: #6a2fa8;
+  --invested: #b8860b;
+  --good: #0b6248;
+  --bad: #a81c28;
+  --country-1: #6a2fa8;
+  --country-2: #b8860b;
+  --country-3: #1f7fb8;
+  --loan-0: #cdb8e6;
+  --loan-1: #e3b341;
+  --loan-2: #a81c28;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #150a22;
+  --surface: #211233;
+  --ink: #f3ecfa;
+  --muted: #bba9ce;
+  --line: #3f2a59;
+  --side: #0e0618;
+  --side-active: #3a1f5c;
+  --brand: #e0b040;
+  --on-brand: #241500;
+  --tint: #321c52;
+  --tint-strong: #43276b;
+  --reference: #b58ae6;
+  --invested: #e3b341;
+  --good: #7fe0b0;
+  --bad: #ffa09c;
+  --country-1: #a274dc;
+  --country-2: #c08c1f;
+  --country-3: #3d8fc6;
+  --loan-0: #5a3d80;
+  --loan-1: #e3b341;
+  --loan-2: #ff7a75;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-base text-ink;
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 3px solid #e6b53c;
+    outline-offset: 2px;
+  }
+  button:disabled,
+  input:disabled {
+    @apply cursor-not-allowed opacity-55;
+  }
+}
+
+@layer components {
+  .card {
+    @apply min-w-0 rounded-2xl border border-line bg-surface px-5 py-4;
+  }
+  .btn-primary {
+    @apply min-h-12 rounded-xl bg-brand px-5 font-semibold text-on-brand;
+  }
+  .btn-secondary {
+    @apply min-h-12 rounded-xl border-[1.5px] border-muted px-5 font-semibold;
+  }
+  .field {
+    @apply min-h-11 w-full rounded-lg border-[1.5px] border-muted bg-surface px-3;
+  }
+  .field[aria-invalid="true"] {
+    @apply border-bad;
+  }
+}
+
+/* La fiche s'imprime seule, avec toutes ses rubriques, en clair même en mode sombre. */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  :root,
+  [data-theme="dark"] {
+    color-scheme: light;
+    --canvas: #f8f5fb;
+    --surface: #ffffff;
+    --ink: #2a1040;
+    --muted: #654f7b;
+    --line: #e6dbf1;
+    --side: #3f1569;
+    --side-active: #5c2a92;
+    --brand: #4b1d7a;
+    --on-brand: #ffffff;
+    --tint: #f3ecfa;
+    --tint-strong: #e3d6f4;
+    --reference: #6a2fa8;
+    --invested: #b8860b;
+    --good: #0b6248;
+    --bad: #a81c28;
+  }
+  article {
+    zoom: 0.92;
+  }
+  body {
+    print-color-adjust: exact;
+    background: #ffffff;
+  }
+  /* Les cadres de l'écran couperaient la fiche à la première page. */
+  #root :has(article) {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

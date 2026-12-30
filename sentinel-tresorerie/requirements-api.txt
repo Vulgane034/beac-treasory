@@ -1,0 +1,15 @@
+# Dépendances runtime minimales de l'image backend/app (API FastAPI).
+# Les dépendances d'analyse/ETL (pandas, pandera, scikit-learn, ...) vivent dans
+# requirements.txt et l'image pipeline/Dockerfile — jamais dans l'image API,
+# pour garder l'image de production la plus petite et la plus auditable possible.
+
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+httpx==0.28.1
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+python-dotenv==1.0.1
+structlog==24.4.0

@@ -1,0 +1,5378 @@
+{
+  "group": {
+    "as_of_date": "2027-01-04",
+    "horizon_days": 30,
+    "constraint_set": {
+      "version": "v0.1-demo",
+      "liquidity_floor": "500000000",
+      "warning_ratio": "1.2"
+    },
+    "available_liquidity": "48500000000.00",
+    "mobilizable_liquidity": "38000000000.00",
+    "total_inflows": "58302000000.00",
+    "total_outflows": "75202000000.00",
+    "lowest_liquidity": "26199000000.00",
+    "lowest_date": "2027-01-26",
+    "end_liquidity": "31600000000.00",
+    "total_shortfall": "1300000000.00",
+    "entities": [
+      {
+        "entity": {
+          "is_synthetic": true,
+          "entity_id": "BQ-A",
+          "entity_name": "Banque A",
+          "country": "Cameroun"
+        },
+        "available_liquidity": "10000000000.00",
+        "mobilizable_liquidity": "8000000000.00",
+        "total_inflows": "12385000000.00",
+        "total_outflows": "18885000000.00",
+        "lowest_liquidity": "2900000000.00",
+        "lowest_date": "2027-01-29",
+        "end_liquidity": "3500000000.00",
+        "status": "tenable",
+        "message": null,
+        "margin_to_floor": "2400000000.00",
+        "first_day_below_floor": null,
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "2490200000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "2080400000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "1260800000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            }
+          ],
+          "max_supported_drop_pct": "29.2"
+        },
+        "projection": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "liquidity": "10000000000.00"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "liquidity": "9947000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "liquidity": "8343000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "liquidity": "8254000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "liquidity": "8136000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "liquidity": "8136000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "liquidity": "8136000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "liquidity": "9242000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "liquidity": "9143000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "liquidity": "9087000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "liquidity": "9026000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "liquidity": "8020000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "liquidity": "8020000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "liquidity": "8020000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "liquidity": "7923000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "liquidity": "6199000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "liquidity": "6146000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "liquidity": "6039000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "liquidity": "6780000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "liquidity": "6780000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "liquidity": "6780000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "liquidity": "6711000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "liquidity": "4819000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "liquidity": "4719000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "liquidity": "4672000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "liquidity": "2900000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "liquidity": "2900000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "liquidity": "2900000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "liquidity": "3670000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "liquidity": "3606000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "liquidity": "3500000000.00"
+          }
+        ],
+        "source_dataset": "synthetic_treasury_v1_20270104",
+        "contractual_flow_count": 8,
+        "estimated_flow_count": 44
+      },
+      {
+        "entity": {
+          "is_synthetic": true,
+          "entity_id": "BQ-B",
+          "entity_name": "Banque B",
+          "country": "Gabon"
+        },
+        "available_liquidity": "28000000000.00",
+        "mobilizable_liquidity": "22000000000.00",
+        "total_inflows": "32245000000.00",
+        "total_outflows": "35245000000.00",
+        "lowest_liquidity": "21500000000.00",
+        "lowest_date": "2027-01-22",
+        "end_liquidity": "25000000000.00",
+        "status": "tenable",
+        "message": null,
+        "margin_to_floor": "21000000000.00",
+        "first_day_below_floor": null,
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "20633850000.00",
+              "lowest_day": 23,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "19691700000.00",
+              "lowest_day": 23,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "17807400000.00",
+              "lowest_day": 23,
+              "below_floor": false
+            }
+          ],
+          "max_supported_drop_pct": "99.8"
+        },
+        "projection": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "liquidity": "28000000000.00"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "liquidity": "27942000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "liquidity": "27896000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "liquidity": "25645000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "liquidity": "25601000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "liquidity": "25601000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "liquidity": "25601000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "liquidity": "25533000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "liquidity": "28975000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "liquidity": "28928000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "liquidity": "28878000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "liquidity": "27436000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "liquidity": "27436000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "liquidity": "27436000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "liquidity": "27378000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "liquidity": "27301000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "liquidity": "24225000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "liquidity": "24166000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "liquidity": "21500000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "liquidity": "21500000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "liquidity": "21500000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "liquidity": "21542000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "liquidity": "21550000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "liquidity": "21576000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "liquidity": "25813000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "liquidity": "25849000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "liquidity": "25849000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "liquidity": "25849000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "liquidity": "24980000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "liquidity": "25000000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "liquidity": "25000000000.00"
+          }
+        ],
+        "source_dataset": "synthetic_treasury_v1_20270104-B",
+        "contractual_flow_count": 7,
+        "estimated_flow_count": 44
+      },
+      {
+        "entity": {
+          "is_synthetic": true,
+          "entity_id": "BQ-C",
+          "entity_name": "Banque C",
+          "country": "Congo"
+        },
+        "available_liquidity": "6500000000.00",
+        "mobilizable_liquidity": "5000000000.00",
+        "total_inflows": "8491000000.00",
+        "total_outflows": "13691000000.00",
+        "lowest_liquidity": "-800000000.00",
+        "lowest_date": "2027-01-21",
+        "end_liquidity": "1300000000.00",
+        "status": "breach",
+        "message": "Point bas de -800 M FCFA à J+17 (21/01/2027), sous le seuil de 500 M FCFA.",
+        "margin_to_floor": "-1300000000.00",
+        "first_day_below_floor": "2027-01-21",
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "-965200000.00",
+              "lowest_day": 17,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "-1130400000.00",
+              "lowest_day": 17,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "-1519600000.00",
+              "lowest_day": 22,
+              "below_floor": true
+            }
+          ],
+          "max_supported_drop_pct": "0.0"
+        },
+        "projection": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "liquidity": "6500000000.00"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "liquidity": "6397000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "liquidity": "6279000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "liquidity": "6168000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "liquidity": "4248000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "liquidity": "4248000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "liquidity": "4248000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "liquidity": "4152000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "liquidity": "4037000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "liquidity": "4542000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "liquidity": "4423000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "liquidity": "3602000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "liquidity": "3602000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "liquidity": "3602000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "liquidity": "3498000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "liquidity": "1501000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "liquidity": "1392000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "liquidity": "-800000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "liquidity": "-779000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "liquidity": "-779000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "liquidity": "-779000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "liquidity": "-752000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "liquidity": "-720000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "liquidity": "1711000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "liquidity": "1745000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "liquidity": "1194000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "liquidity": "1194000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "liquidity": "1194000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "liquidity": "1233000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "liquidity": "1252000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "liquidity": "1300000000.00"
+          }
+        ],
+        "source_dataset": "synthetic_treasury_v1_20270104-C",
+        "contractual_flow_count": 7,
+        "estimated_flow_count": 44
+      },
+      {
+        "entity": {
+          "is_synthetic": true,
+          "entity_id": "BQ-D",
+          "entity_name": "Banque D",
+          "country": "Tchad"
+        },
+        "available_liquidity": "4000000000.00",
+        "mobilizable_liquidity": "3000000000.00",
+        "total_inflows": "5181000000.00",
+        "total_outflows": "7381000000.00",
+        "lowest_liquidity": "550000000.00",
+        "lowest_date": "2027-01-26",
+        "end_liquidity": "1800000000.00",
+        "status": "warning",
+        "message": "Point bas de 550 M FCFA à J+22 (26/01/2027), proche du seuil de 500 M FCFA.",
+        "margin_to_floor": "50000000.00",
+        "first_day_below_floor": null,
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "423950000.00",
+              "lowest_day": 22,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "297900000.00",
+              "lowest_day": 22,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "-11200000.00",
+              "lowest_day": 28,
+              "below_floor": true
+            }
+          ],
+          "max_supported_drop_pct": "1.9"
+        },
+        "projection": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "liquidity": "4000000000.00"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "liquidity": "3926000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "liquidity": "3859000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "liquidity": "3196000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "liquidity": "3127000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "liquidity": "3127000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "liquidity": "3127000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "liquidity": "3049000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "liquidity": "2990000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "liquidity": "2922000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "liquidity": "3355000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "liquidity": "2928000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "liquidity": "2928000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "liquidity": "2928000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "liquidity": "2854000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "liquidity": "2795000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "liquidity": "1817000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "liquidity": "1744000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "liquidity": "1679000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "liquidity": "1679000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "liquidity": "1679000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "liquidity": "1607000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "liquidity": "550000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "liquidity": "579000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "liquidity": "601000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "liquidity": "618000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "liquidity": "618000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "liquidity": "618000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "liquidity": "642000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "liquidity": "1763000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "liquidity": "1800000000.00"
+          }
+        ],
+        "source_dataset": "synthetic_treasury_v1_20270104-D",
+        "contractual_flow_count": 6,
+        "estimated_flow_count": 44
+      }
+    ],
+    "missing_entities": [],
+    "projection": [
+      {
+        "horizon_day": 0,
+        "projected_date": "2027-01-04",
+        "liquidity": "48500000000.00"
+      },
+      {
+        "horizon_day": 1,
+        "projected_date": "2027-01-05",
+        "liquidity": "48212000000.00"
+      },
+      {
+        "horizon_day": 2,
+        "projected_date": "2027-01-06",
+        "liquidity": "46377000000.00"
+      },
+      {
+        "horizon_day": 3,
+        "projected_date": "2027-01-07",
+        "liquidity": "43263000000.00"
+      },
+      {
+        "horizon_day": 4,
+        "projected_date": "2027-01-08",
+        "liquidity": "41112000000.00"
+      },
+      {
+        "horizon_day": 5,
+        "projected_date": "2027-01-09",
+        "liquidity": "41112000000.00"
+      },
+      {
+        "horizon_day": 6,
+        "projected_date": "2027-01-10",
+        "liquidity": "41112000000.00"
+      },
+      {
+        "horizon_day": 7,
+        "projected_date": "2027-01-11",
+        "liquidity": "41976000000.00"
+      },
+      {
+        "horizon_day": 8,
+        "projected_date": "2027-01-12",
+        "liquidity": "45145000000.00"
+      },
+      {
+        "horizon_day": 9,
+        "projected_date": "2027-01-13",
+        "liquidity": "45479000000.00"
+      },
+      {
+        "horizon_day": 10,
+        "projected_date": "2027-01-14",
+        "liquidity": "45682000000.00"
+      },
+      {
+        "horizon_day": 11,
+        "projected_date": "2027-01-15",
+        "liquidity": "41986000000.00"
+      },
+      {
+        "horizon_day": 12,
+        "projected_date": "2027-01-16",
+        "liquidity": "41986000000.00"
+      },
+      {
+        "horizon_day": 13,
+        "projected_date": "2027-01-17",
+        "liquidity": "41986000000.00"
+      },
+      {
+        "horizon_day": 14,
+        "projected_date": "2027-01-18",
+        "liquidity": "41653000000.00"
+      },
+      {
+        "horizon_day": 15,
+        "projected_date": "2027-01-19",
+        "liquidity": "37796000000.00"
+      },
+      {
+        "horizon_day": 16,
+        "projected_date": "2027-01-20",
+        "liquidity": "33580000000.00"
+      },
+      {
+        "horizon_day": 17,
+        "projected_date": "2027-01-21",
+        "liquidity": "31149000000.00"
+      },
+      {
+        "horizon_day": 18,
+        "projected_date": "2027-01-22",
+        "liquidity": "29180000000.00"
+      },
+      {
+        "horizon_day": 19,
+        "projected_date": "2027-01-23",
+        "liquidity": "29180000000.00"
+      },
+      {
+        "horizon_day": 20,
+        "projected_date": "2027-01-24",
+        "liquidity": "29180000000.00"
+      },
+      {
+        "horizon_day": 21,
+        "projected_date": "2027-01-25",
+        "liquidity": "29108000000.00"
+      },
+      {
+        "horizon_day": 22,
+        "projected_date": "2027-01-26",
+        "liquidity": "26199000000.00"
+      },
+      {
+        "horizon_day": 23,
+        "projected_date": "2027-01-27",
+        "liquidity": "28585000000.00"
+      },
+      {
+        "horizon_day": 24,
+        "projected_date": "2027-01-28",
+        "liquidity": "32831000000.00"
+      },
+      {
+        "horizon_day": 25,
+        "projected_date": "2027-01-29",
+        "liquidity": "30561000000.00"
+      },
+      {
+        "horizon_day": 26,
+        "projected_date": "2027-01-30",
+        "liquidity": "30561000000.00"
+      },
+      {
+        "horizon_day": 27,
+        "projected_date": "2027-01-31",
+        "liquidity": "30561000000.00"
+      },
+      {
+        "horizon_day": 28,
+        "projected_date": "2027-02-01",
+        "liquidity": "30525000000.00"
+      },
+      {
+        "horizon_day": 29,
+        "projected_date": "2027-02-02",
+        "liquidity": "31621000000.00"
+      },
+      {
+        "horizon_day": 30,
+        "projected_date": "2027-02-03",
+        "liquidity": "31600000000.00"
+      }
+    ]
+  },
+  "flows": {
+    "as_of_date": "2027-01-04",
+    "horizon_days": 30,
+    "total_inflows": "58302000000.00",
+    "total_outflows": "75202000000.00",
+    "daily": [
+      {
+        "flow_date": "2027-01-04",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-05",
+        "inflows": "1959000000.00",
+        "outflows": "2247000000.00"
+      },
+      {
+        "flow_date": "2027-01-06",
+        "inflows": "1955000000.00",
+        "outflows": "3790000000.00"
+      },
+      {
+        "flow_date": "2027-01-07",
+        "inflows": "1925000000.00",
+        "outflows": "5039000000.00"
+      },
+      {
+        "flow_date": "2027-01-08",
+        "inflows": "1646000000.00",
+        "outflows": "3797000000.00"
+      },
+      {
+        "flow_date": "2027-01-09",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-10",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-11",
+        "inflows": "3279000000.00",
+        "outflows": "2415000000.00"
+      },
+      {
+        "flow_date": "2027-01-12",
+        "inflows": "5353000000.00",
+        "outflows": "2184000000.00"
+      },
+      {
+        "flow_date": "2027-01-13",
+        "inflows": "2449000000.00",
+        "outflows": "2115000000.00"
+      },
+      {
+        "flow_date": "2027-01-14",
+        "inflows": "2650000000.00",
+        "outflows": "2447000000.00"
+      },
+      {
+        "flow_date": "2027-01-15",
+        "inflows": "1903000000.00",
+        "outflows": "5599000000.00"
+      },
+      {
+        "flow_date": "2027-01-16",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-17",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-18",
+        "inflows": "2089000000.00",
+        "outflows": "2422000000.00"
+      },
+      {
+        "flow_date": "2027-01-19",
+        "inflows": "1803000000.00",
+        "outflows": "5660000000.00"
+      },
+      {
+        "flow_date": "2027-01-20",
+        "inflows": "2009000000.00",
+        "outflows": "6225000000.00"
+      },
+      {
+        "flow_date": "2027-01-21",
+        "inflows": "1951000000.00",
+        "outflows": "4382000000.00"
+      },
+      {
+        "flow_date": "2027-01-22",
+        "inflows": "2678000000.00",
+        "outflows": "4647000000.00"
+      },
+      {
+        "flow_date": "2027-01-23",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-24",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-25",
+        "inflows": "1843000000.00",
+        "outflows": "1915000000.00"
+      },
+      {
+        "flow_date": "2027-01-26",
+        "inflows": "1954000000.00",
+        "outflows": "4863000000.00"
+      },
+      {
+        "flow_date": "2027-01-27",
+        "inflows": "4574000000.00",
+        "outflows": "2188000000.00"
+      },
+      {
+        "flow_date": "2027-01-28",
+        "inflows": "6596000000.00",
+        "outflows": "2350000000.00"
+      },
+      {
+        "flow_date": "2027-01-29",
+        "inflows": "2052000000.00",
+        "outflows": "4322000000.00"
+      },
+      {
+        "flow_date": "2027-01-30",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-01-31",
+        "inflows": "0",
+        "outflows": "0"
+      },
+      {
+        "flow_date": "2027-02-01",
+        "inflows": "2935000000.00",
+        "outflows": "2971000000.00"
+      },
+      {
+        "flow_date": "2027-02-02",
+        "inflows": "2875000000.00",
+        "outflows": "1779000000.00"
+      },
+      {
+        "flow_date": "2027-02-03",
+        "inflows": "1824000000.00",
+        "outflows": "1845000000.00"
+      }
+    ],
+    "categories": [
+      {
+        "category": "retraits_clientele",
+        "direction": "outflow",
+        "amount": "47652000000.00",
+        "share_pct": "63.4"
+      },
+      {
+        "category": "encaissements_clientele",
+        "direction": "inflow",
+        "amount": "43102000000.00",
+        "share_pct": "73.9"
+      },
+      {
+        "category": "echeance_titres_publics",
+        "direction": "inflow",
+        "amount": "13300000000.00",
+        "share_pct": "22.8"
+      },
+      {
+        "category": "remboursement_interbancaire",
+        "direction": "outflow",
+        "amount": "10900000000.00",
+        "share_pct": "14.5"
+      },
+      {
+        "category": "decaissement_credits",
+        "direction": "outflow",
+        "amount": "7400000000.00",
+        "share_pct": "9.8"
+      },
+      {
+        "category": "virements_salaires",
+        "direction": "outflow",
+        "amount": "5900000000.00",
+        "share_pct": "7.8"
+      },
+      {
+        "category": "impots_et_taxes",
+        "direction": "outflow",
+        "amount": "3350000000.00",
+        "share_pct": "4.5"
+      },
+      {
+        "category": "remboursement_credits",
+        "direction": "inflow",
+        "amount": "1900000000.00",
+        "share_pct": "3.3"
+      }
+    ],
+    "maturities": [
+      {
+        "flow_id": "FLX-20270104-005",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-06",
+        "direction": "outflow",
+        "amount": "1500000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-B-007",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-07",
+        "direction": "outflow",
+        "amount": "2200000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-D-007",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-01-07",
+        "direction": "outflow",
+        "amount": "600000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-C-009",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-08",
+        "direction": "outflow",
+        "amount": "1800000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-011",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-11",
+        "direction": "inflow",
+        "amount": "1200000000.00",
+        "category": "echeance_titres_publics"
+      },
+      {
+        "flow_id": "FLX-20270104-B-013",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-12",
+        "direction": "inflow",
+        "amount": "3500000000.00",
+        "category": "echeance_titres_publics"
+      },
+      {
+        "flow_id": "FLX-20270104-C-015",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-13",
+        "direction": "inflow",
+        "amount": "600000000.00",
+        "category": "remboursement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-D-017",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-01-14",
+        "direction": "inflow",
+        "amount": "500000000.00",
+        "category": "remboursement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-B-021",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-15",
+        "direction": "outflow",
+        "amount": "1400000000.00",
+        "category": "impots_et_taxes"
+      },
+      {
+        "flow_id": "FLX-20270104-021",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-15",
+        "direction": "outflow",
+        "amount": "900000000.00",
+        "category": "impots_et_taxes"
+      },
+      {
+        "flow_id": "FLX-20270104-C-021",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-15",
+        "direction": "outflow",
+        "amount": "700000000.00",
+        "category": "impots_et_taxes"
+      },
+      {
+        "flow_id": "FLX-20270104-D-021",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-01-15",
+        "direction": "outflow",
+        "amount": "350000000.00",
+        "category": "impots_et_taxes"
+      },
+      {
+        "flow_id": "FLX-20270104-C-026",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-19",
+        "direction": "outflow",
+        "amount": "1900000000.00",
+        "category": "decaissement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-026",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-19",
+        "direction": "outflow",
+        "amount": "1600000000.00",
+        "category": "decaissement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-B-028",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-20",
+        "direction": "outflow",
+        "amount": "3000000000.00",
+        "category": "decaissement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-D-028",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-01-20",
+        "direction": "outflow",
+        "amount": "900000000.00",
+        "category": "decaissement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-C-031",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-21",
+        "direction": "outflow",
+        "amount": "2100000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-B-033",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-22",
+        "direction": "outflow",
+        "amount": "2600000000.00",
+        "category": "virements_salaires"
+      },
+      {
+        "flow_id": "FLX-20270104-032",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-22",
+        "direction": "inflow",
+        "amount": "800000000.00",
+        "category": "remboursement_credits"
+      },
+      {
+        "flow_id": "FLX-20270104-038",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-26",
+        "direction": "outflow",
+        "amount": "1800000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-D-037",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-01-26",
+        "direction": "outflow",
+        "amount": "1000000000.00",
+        "category": "virements_salaires"
+      },
+      {
+        "flow_id": "FLX-20270104-C-039",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-27",
+        "direction": "inflow",
+        "amount": "2400000000.00",
+        "category": "echeance_titres_publics"
+      },
+      {
+        "flow_id": "FLX-20270104-B-041",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-01-28",
+        "direction": "inflow",
+        "amount": "4200000000.00",
+        "category": "echeance_titres_publics"
+      },
+      {
+        "flow_id": "FLX-20270104-045",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-01-29",
+        "direction": "outflow",
+        "amount": "1700000000.00",
+        "category": "virements_salaires"
+      },
+      {
+        "flow_id": "FLX-20270104-C-045",
+        "entity_id": "BQ-C",
+        "flow_date": "2027-01-29",
+        "direction": "outflow",
+        "amount": "600000000.00",
+        "category": "virements_salaires"
+      },
+      {
+        "flow_id": "FLX-20270104-047",
+        "entity_id": "BQ-A",
+        "flow_date": "2027-02-01",
+        "direction": "inflow",
+        "amount": "900000000.00",
+        "category": "echeance_titres_publics"
+      },
+      {
+        "flow_id": "FLX-20270104-B-046",
+        "entity_id": "BQ-B",
+        "flow_date": "2027-02-01",
+        "direction": "outflow",
+        "amount": "900000000.00",
+        "category": "remboursement_interbancaire"
+      },
+      {
+        "flow_id": "FLX-20270104-D-047",
+        "entity_id": "BQ-D",
+        "flow_date": "2027-02-02",
+        "direction": "inflow",
+        "amount": "1100000000.00",
+        "category": "echeance_titres_publics"
+      }
+    ],
+    "outflow_concentration_pct": "28.3"
+  },
+  "situation": {
+    "position": {
+      "is_synthetic": true,
+      "position_id": "POS-20270104",
+      "entity_id": "BQ-A",
+      "as_of_date": "2027-01-04",
+      "currency": "XAF",
+      "available_liquidity": "10000000000.00",
+      "mobilizable_liquidity": "8000000000.00",
+      "source_dataset": "synthetic_treasury_v1_20270104"
+    },
+    "instruments": [
+      {
+        "is_synthetic": true,
+        "instrument_id": "BTA-DEMO-13S",
+        "instrument_type": "BTA",
+        "issuer_country": "DEMO",
+        "nominal_unit": "1000000.00",
+        "tenor_days": 91,
+        "rate_pct": "5.5000",
+        "price_pct": null,
+        "issue_date": "2027-01-04",
+        "maturity_date": "2027-04-05",
+        "day_count_convention": "ACT/360",
+        "fee_bps": "5.0000"
+      },
+      {
+        "is_synthetic": true,
+        "instrument_id": "BTA-DEMO-52S",
+        "instrument_type": "BTA",
+        "issuer_country": "DEMO",
+        "nominal_unit": "1000000.00",
+        "tenor_days": 364,
+        "rate_pct": "6.5000",
+        "price_pct": null,
+        "issue_date": "2027-01-04",
+        "maturity_date": "2028-01-03",
+        "day_count_convention": "ACT/360",
+        "fee_bps": "5.0000"
+      },
+      {
+        "is_synthetic": true,
+        "instrument_id": "OTA-DEMO-2A",
+        "instrument_type": "OTA",
+        "issuer_country": "DEMO",
+        "nominal_unit": "10000.00",
+        "tenor_days": 731,
+        "rate_pct": "7.5000",
+        "price_pct": "100.0000",
+        "issue_date": "2027-01-04",
+        "maturity_date": "2029-01-04",
+        "day_count_convention": "ACT/ACT",
+        "fee_bps": "10.0000"
+      }
+    ],
+    "constraint_set": {
+      "version": "v0.1-demo",
+      "liquidity_floor": "500000000",
+      "warning_ratio": "1.2"
+    },
+    "projection": [
+      {
+        "horizon_day": 0,
+        "projected_date": "2027-01-04",
+        "baseline_liquidity": "10000000000.00",
+        "post_investment_liquidity": "10000000000.00",
+        "cumulative_needs": "0"
+      },
+      {
+        "horizon_day": 1,
+        "projected_date": "2027-01-05",
+        "baseline_liquidity": "9947000000.00",
+        "post_investment_liquidity": "9947000000.00",
+        "cumulative_needs": "530000000.00"
+      },
+      {
+        "horizon_day": 2,
+        "projected_date": "2027-01-06",
+        "baseline_liquidity": "8343000000.00",
+        "post_investment_liquidity": "8343000000.00",
+        "cumulative_needs": "2576000000.00"
+      },
+      {
+        "horizon_day": 3,
+        "projected_date": "2027-01-07",
+        "baseline_liquidity": "8254000000.00",
+        "post_investment_liquidity": "8254000000.00",
+        "cumulative_needs": "3017000000.00"
+      },
+      {
+        "horizon_day": 4,
+        "projected_date": "2027-01-08",
+        "baseline_liquidity": "8136000000.00",
+        "post_investment_liquidity": "8136000000.00",
+        "cumulative_needs": "3453000000.00"
+      },
+      {
+        "horizon_day": 5,
+        "projected_date": "2027-01-09",
+        "baseline_liquidity": "8136000000.00",
+        "post_investment_liquidity": "8136000000.00",
+        "cumulative_needs": "3453000000.00"
+      },
+      {
+        "horizon_day": 6,
+        "projected_date": "2027-01-10",
+        "baseline_liquidity": "8136000000.00",
+        "post_investment_liquidity": "8136000000.00",
+        "cumulative_needs": "3453000000.00"
+      },
+      {
+        "horizon_day": 7,
+        "projected_date": "2027-01-11",
+        "baseline_liquidity": "9242000000.00",
+        "post_investment_liquidity": "9242000000.00",
+        "cumulative_needs": "4032000000.00"
+      },
+      {
+        "horizon_day": 8,
+        "projected_date": "2027-01-12",
+        "baseline_liquidity": "9143000000.00",
+        "post_investment_liquidity": "9143000000.00",
+        "cumulative_needs": "4627000000.00"
+      },
+      {
+        "horizon_day": 9,
+        "projected_date": "2027-01-13",
+        "baseline_liquidity": "9087000000.00",
+        "post_investment_liquidity": "9087000000.00",
+        "cumulative_needs": "5087000000.00"
+      },
+      {
+        "horizon_day": 10,
+        "projected_date": "2027-01-14",
+        "baseline_liquidity": "9026000000.00",
+        "post_investment_liquidity": "9026000000.00",
+        "cumulative_needs": "5689000000.00"
+      },
+      {
+        "horizon_day": 11,
+        "projected_date": "2027-01-15",
+        "baseline_liquidity": "8020000000.00",
+        "post_investment_liquidity": "8020000000.00",
+        "cumulative_needs": "7053000000.00"
+      },
+      {
+        "horizon_day": 12,
+        "projected_date": "2027-01-16",
+        "baseline_liquidity": "8020000000.00",
+        "post_investment_liquidity": "8020000000.00",
+        "cumulative_needs": "7053000000.00"
+      },
+      {
+        "horizon_day": 13,
+        "projected_date": "2027-01-17",
+        "baseline_liquidity": "8020000000.00",
+        "post_investment_liquidity": "8020000000.00",
+        "cumulative_needs": "7053000000.00"
+      },
+      {
+        "horizon_day": 14,
+        "projected_date": "2027-01-18",
+        "baseline_liquidity": "7923000000.00",
+        "post_investment_liquidity": "7923000000.00",
+        "cumulative_needs": "7471000000.00"
+      },
+      {
+        "horizon_day": 15,
+        "projected_date": "2027-01-19",
+        "baseline_liquidity": "6199000000.00",
+        "post_investment_liquidity": "6199000000.00",
+        "cumulative_needs": "9555000000.00"
+      },
+      {
+        "horizon_day": 16,
+        "projected_date": "2027-01-20",
+        "baseline_liquidity": "6146000000.00",
+        "post_investment_liquidity": "6146000000.00",
+        "cumulative_needs": "10137000000.00"
+      },
+      {
+        "horizon_day": 17,
+        "projected_date": "2027-01-21",
+        "baseline_liquidity": "6039000000.00",
+        "post_investment_liquidity": "6039000000.00",
+        "cumulative_needs": "10544000000.00"
+      },
+      {
+        "horizon_day": 18,
+        "projected_date": "2027-01-22",
+        "baseline_liquidity": "6780000000.00",
+        "post_investment_liquidity": "6780000000.00",
+        "cumulative_needs": "10953000000.00"
+      },
+      {
+        "horizon_day": 19,
+        "projected_date": "2027-01-23",
+        "baseline_liquidity": "6780000000.00",
+        "post_investment_liquidity": "6780000000.00",
+        "cumulative_needs": "10953000000.00"
+      },
+      {
+        "horizon_day": 20,
+        "projected_date": "2027-01-24",
+        "baseline_liquidity": "6780000000.00",
+        "post_investment_liquidity": "6780000000.00",
+        "cumulative_needs": "10953000000.00"
+      },
+      {
+        "horizon_day": 21,
+        "projected_date": "2027-01-25",
+        "baseline_liquidity": "6711000000.00",
+        "post_investment_liquidity": "6711000000.00",
+        "cumulative_needs": "11527000000.00"
+      },
+      {
+        "horizon_day": 22,
+        "projected_date": "2027-01-26",
+        "baseline_liquidity": "4819000000.00",
+        "post_investment_liquidity": "4819000000.00",
+        "cumulative_needs": "13852000000.00"
+      },
+      {
+        "horizon_day": 23,
+        "projected_date": "2027-01-27",
+        "baseline_liquidity": "4719000000.00",
+        "post_investment_liquidity": "4719000000.00",
+        "cumulative_needs": "14493000000.00"
+      },
+      {
+        "horizon_day": 24,
+        "projected_date": "2027-01-28",
+        "baseline_liquidity": "4672000000.00",
+        "post_investment_liquidity": "4672000000.00",
+        "cumulative_needs": "15090000000.00"
+      },
+      {
+        "horizon_day": 25,
+        "projected_date": "2027-01-29",
+        "baseline_liquidity": "2900000000.00",
+        "post_investment_liquidity": "2900000000.00",
+        "cumulative_needs": "17296000000.00"
+      },
+      {
+        "horizon_day": 26,
+        "projected_date": "2027-01-30",
+        "baseline_liquidity": "2900000000.00",
+        "post_investment_liquidity": "2900000000.00",
+        "cumulative_needs": "17296000000.00"
+      },
+      {
+        "horizon_day": 27,
+        "projected_date": "2027-01-31",
+        "baseline_liquidity": "2900000000.00",
+        "post_investment_liquidity": "2900000000.00",
+        "cumulative_needs": "17296000000.00"
+      },
+      {
+        "horizon_day": 28,
+        "projected_date": "2027-02-01",
+        "baseline_liquidity": "3670000000.00",
+        "post_investment_liquidity": "3670000000.00",
+        "cumulative_needs": "17945000000.00"
+      },
+      {
+        "horizon_day": 29,
+        "projected_date": "2027-02-02",
+        "baseline_liquidity": "3606000000.00",
+        "post_investment_liquidity": "3606000000.00",
+        "cumulative_needs": "18335000000.00"
+      },
+      {
+        "horizon_day": 30,
+        "projected_date": "2027-02-03",
+        "baseline_liquidity": "3500000000.00",
+        "post_investment_liquidity": "3500000000.00",
+        "cumulative_needs": "18885000000.00"
+      }
+    ]
+  },
+  "simulations": {
+    "0": {
+      "result": {
+        "scenario_id": "FIX",
+        "liquidity_by_horizon": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "baseline_liquidity": "10000000000",
+            "post_investment_liquidity": "10000000000",
+            "cumulative_needs": "0"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "baseline_liquidity": "9947000000.00",
+            "post_investment_liquidity": "9947000000.00",
+            "cumulative_needs": "530000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "baseline_liquidity": "8343000000.00",
+            "post_investment_liquidity": "8343000000.00",
+            "cumulative_needs": "2576000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "baseline_liquidity": "8254000000.00",
+            "post_investment_liquidity": "8254000000.00",
+            "cumulative_needs": "3017000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "8136000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "8136000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "8136000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "baseline_liquidity": "9242000000.00",
+            "post_investment_liquidity": "9242000000.00",
+            "cumulative_needs": "4032000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "baseline_liquidity": "9143000000.00",
+            "post_investment_liquidity": "9143000000.00",
+            "cumulative_needs": "4627000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "baseline_liquidity": "9087000000.00",
+            "post_investment_liquidity": "9087000000.00",
+            "cumulative_needs": "5087000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "baseline_liquidity": "9026000000.00",
+            "post_investment_liquidity": "9026000000.00",
+            "cumulative_needs": "5689000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "8020000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "8020000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "8020000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "baseline_liquidity": "7923000000.00",
+            "post_investment_liquidity": "7923000000.00",
+            "cumulative_needs": "7471000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "baseline_liquidity": "6199000000.00",
+            "post_investment_liquidity": "6199000000.00",
+            "cumulative_needs": "9555000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "baseline_liquidity": "6146000000.00",
+            "post_investment_liquidity": "6146000000.00",
+            "cumulative_needs": "10137000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "baseline_liquidity": "6039000000.00",
+            "post_investment_liquidity": "6039000000.00",
+            "cumulative_needs": "10544000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "6780000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "6780000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "6780000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "baseline_liquidity": "6711000000.00",
+            "post_investment_liquidity": "6711000000.00",
+            "cumulative_needs": "11527000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "baseline_liquidity": "4819000000.00",
+            "post_investment_liquidity": "4819000000.00",
+            "cumulative_needs": "13852000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "baseline_liquidity": "4719000000.00",
+            "post_investment_liquidity": "4719000000.00",
+            "cumulative_needs": "14493000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "baseline_liquidity": "4672000000.00",
+            "post_investment_liquidity": "4672000000.00",
+            "cumulative_needs": "15090000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "2900000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "2900000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "2900000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "baseline_liquidity": "3670000000.00",
+            "post_investment_liquidity": "3670000000.00",
+            "cumulative_needs": "17945000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "baseline_liquidity": "3606000000.00",
+            "post_investment_liquidity": "3606000000.00",
+            "cumulative_needs": "18335000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "baseline_liquidity": "3500000000.00",
+            "post_investment_liquidity": "3500000000.00",
+            "cumulative_needs": "18885000000.00"
+          }
+        ],
+        "investment_metrics": {
+          "total_invested": "0",
+          "weighted_gross_yield_pct": "0",
+          "weighted_net_yield_pct": "0",
+          "total_fees": "0",
+          "residual_liquidity_end_of_horizon": "3500000000.00"
+        },
+        "constraint_breaches": [],
+        "assumptions": [
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)"
+        ],
+        "calculation_version": "0.1.0",
+        "generated_at": "2026-12-30T18:36:38.876210Z"
+      },
+      "brief": {
+        "brief_id": "DB-FIX",
+        "scenario_id": "FIX",
+        "entity_id": "BQ-A",
+        "as_of_date": "2027-01-04",
+        "generated_at": "2026-12-30T18:36:38.876210Z",
+        "calculation_version": "0.1.0",
+        "constraints_version": "v0.1-demo",
+        "opening_situation": {
+          "available_liquidity": "10000000000",
+          "mobilizable_liquidity": "8000000000.00",
+          "horizon_days": 30,
+          "total_inflows": "12385000000.00",
+          "total_outflows": "18885000000.00"
+        },
+        "data_sources": [
+          "gold.cash_position : synthetic_treasury_v1_20270104 (données fictives)",
+          "gold.cash_flow : synthetic_treasury_v1_20270104 (52 flux)"
+        ],
+        "assumptions": [
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)",
+          "HYPOTHESE_DEMO : résistance testée sur une baisse uniforme des encaissements estimés"
+        ],
+        "compared_options": [
+          {
+            "label": "Sans placement",
+            "total_invested": "0",
+            "net_interest": "0",
+            "net_yield_pct": "0",
+            "lowest_liquidity": "2900000000.00",
+            "lowest_date": "2027-01-29",
+            "residual_liquidity_end_of_horizon": "3500000000.00",
+            "status": "tenable"
+          }
+        ],
+        "impacts": {
+          "net_interest": "0",
+          "lowest_liquidity_delta": "0.00",
+          "residual_liquidity_delta": "0.00"
+        },
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "2490200000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "2080400000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "1260800000.00",
+              "lowest_day": 25,
+              "below_floor": false
+            }
+          ],
+          "max_supported_drop_pct": "29.2"
+        },
+        "constraint_breaches": [],
+        "limits": [
+          "Conventions BTA et OTA issues de documents BEAC de 2020, non validées par un spécialiste.",
+          "Seuil de liquidité fictif : ce n'est pas un ratio COBAC.",
+          "Projection des flux connus, et non prévision : aucune marge d'incertitude.",
+          "Jours fériés, fiscalité et coût de financement ignorés.",
+          "Aide à la décision : aucun ordre n'est transmis, la décision revient à un responsable."
+        ],
+        "status": "draft",
+        "validator_id": null,
+        "validated_at": null,
+        "validator_comment": null
+      }
+    },
+    "2000000000": {
+      "result": {
+        "scenario_id": "FIX",
+        "liquidity_by_horizon": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "baseline_liquidity": "10000000000",
+            "post_investment_liquidity": "7999000000.00",
+            "cumulative_needs": "0"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "baseline_liquidity": "9947000000.00",
+            "post_investment_liquidity": "7946000000.00",
+            "cumulative_needs": "530000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "baseline_liquidity": "8343000000.00",
+            "post_investment_liquidity": "6342000000.00",
+            "cumulative_needs": "2576000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "baseline_liquidity": "8254000000.00",
+            "post_investment_liquidity": "6253000000.00",
+            "cumulative_needs": "3017000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "6135000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "6135000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "6135000000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "baseline_liquidity": "9242000000.00",
+            "post_investment_liquidity": "7241000000.00",
+            "cumulative_needs": "4032000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "baseline_liquidity": "9143000000.00",
+            "post_investment_liquidity": "7142000000.00",
+            "cumulative_needs": "4627000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "baseline_liquidity": "9087000000.00",
+            "post_investment_liquidity": "7086000000.00",
+            "cumulative_needs": "5087000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "baseline_liquidity": "9026000000.00",
+            "post_investment_liquidity": "7025000000.00",
+            "cumulative_needs": "5689000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "6019000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "6019000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "6019000000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "baseline_liquidity": "7923000000.00",
+            "post_investment_liquidity": "5922000000.00",
+            "cumulative_needs": "7471000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "baseline_liquidity": "6199000000.00",
+            "post_investment_liquidity": "4198000000.00",
+            "cumulative_needs": "9555000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "baseline_liquidity": "6146000000.00",
+            "post_investment_liquidity": "4145000000.00",
+            "cumulative_needs": "10137000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "baseline_liquidity": "6039000000.00",
+            "post_investment_liquidity": "4038000000.00",
+            "cumulative_needs": "10544000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "4779000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "4779000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "4779000000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "baseline_liquidity": "6711000000.00",
+            "post_investment_liquidity": "4710000000.00",
+            "cumulative_needs": "11527000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "baseline_liquidity": "4819000000.00",
+            "post_investment_liquidity": "2818000000.00",
+            "cumulative_needs": "13852000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "baseline_liquidity": "4719000000.00",
+            "post_investment_liquidity": "2718000000.00",
+            "cumulative_needs": "14493000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "baseline_liquidity": "4672000000.00",
+            "post_investment_liquidity": "2671000000.00",
+            "cumulative_needs": "15090000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "899000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "899000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "899000000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "baseline_liquidity": "3670000000.00",
+            "post_investment_liquidity": "1669000000.00",
+            "cumulative_needs": "17945000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "baseline_liquidity": "3606000000.00",
+            "post_investment_liquidity": "1605000000.00",
+            "cumulative_needs": "18335000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "baseline_liquidity": "3500000000.00",
+            "post_investment_liquidity": "1499000000.00",
+            "cumulative_needs": "18885000000.00"
+          }
+        ],
+        "investment_metrics": {
+          "total_invested": "2000000000",
+          "weighted_gross_yield_pct": "5.7762",
+          "weighted_net_yield_pct": "5.5643",
+          "total_fees": "1000000.00",
+          "residual_liquidity_end_of_horizon": "1499000000.00"
+        },
+        "constraint_breaches": [],
+        "assumptions": [
+          "Comparé au scénario sans placement : liquidité résiduelle à J+30 de 1,5 Md FCFA contre 3,5 Md FCFA.",
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)"
+        ],
+        "calculation_version": "0.1.0",
+        "generated_at": "2026-12-30T18:36:38.882754Z"
+      },
+      "brief": {
+        "brief_id": "DB-FIX",
+        "scenario_id": "FIX",
+        "entity_id": "BQ-A",
+        "as_of_date": "2027-01-04",
+        "generated_at": "2026-12-30T18:36:38.882754Z",
+        "calculation_version": "0.1.0",
+        "constraints_version": "v0.1-demo",
+        "opening_situation": {
+          "available_liquidity": "10000000000",
+          "mobilizable_liquidity": "8000000000.00",
+          "horizon_days": 30,
+          "total_inflows": "12385000000.00",
+          "total_outflows": "18885000000.00"
+        },
+        "data_sources": [
+          "gold.cash_position : synthetic_treasury_v1_20270104 (données fictives)",
+          "gold.cash_flow : synthetic_treasury_v1_20270104 (52 flux)"
+        ],
+        "assumptions": [
+          "Comparé au scénario sans placement : liquidité résiduelle à J+30 de 1,5 Md FCFA contre 3,5 Md FCFA.",
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)",
+          "HYPOTHESE_DEMO : résistance testée sur une baisse uniforme des encaissements estimés"
+        ],
+        "compared_options": [
+          {
+            "label": "Sans placement",
+            "total_invested": "0",
+            "net_interest": "0",
+            "net_yield_pct": "0",
+            "lowest_liquidity": "2900000000.00",
+            "lowest_date": "2027-01-29",
+            "residual_liquidity_end_of_horizon": "3500000000.00",
+            "status": "tenable"
+          },
+          {
+            "label": "2,0 Md FCFA en BTA 91 jours",
+            "total_invested": "2000000000",
+            "net_interest": "27197580.25",
+            "net_yield_pct": "5.5643",
+            "lowest_liquidity": "899000000.00",
+            "lowest_date": "2027-01-29",
+            "residual_liquidity_end_of_horizon": "1499000000.00",
+            "status": "tenable"
+          }
+        ],
+        "impacts": {
+          "net_interest": "27197580.25",
+          "lowest_liquidity_delta": "-2001000000.00",
+          "residual_liquidity_delta": "-2001000000.00"
+        },
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "489200000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "79400000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "-740200000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            }
+          ],
+          "max_supported_drop_pct": "4.8"
+        },
+        "constraint_breaches": [],
+        "limits": [
+          "Conventions BTA et OTA issues de documents BEAC de 2020, non validées par un spécialiste.",
+          "Seuil de liquidité fictif : ce n'est pas un ratio COBAC.",
+          "Projection des flux connus, et non prévision : aucune marge d'incertitude.",
+          "Jours fériés, fiscalité et coût de financement ignorés.",
+          "Aide à la décision : aucun ordre n'est transmis, la décision revient à un responsable."
+        ],
+        "status": "draft",
+        "validator_id": null,
+        "validated_at": null,
+        "validator_comment": null
+      }
+    },
+    "3000000000": {
+      "result": {
+        "scenario_id": "FIX",
+        "liquidity_by_horizon": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "baseline_liquidity": "10000000000",
+            "post_investment_liquidity": "6998500000.00",
+            "cumulative_needs": "0"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "baseline_liquidity": "9947000000.00",
+            "post_investment_liquidity": "6945500000.00",
+            "cumulative_needs": "530000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "baseline_liquidity": "8343000000.00",
+            "post_investment_liquidity": "5341500000.00",
+            "cumulative_needs": "2576000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "baseline_liquidity": "8254000000.00",
+            "post_investment_liquidity": "5252500000.00",
+            "cumulative_needs": "3017000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "5134500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "5134500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "5134500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "baseline_liquidity": "9242000000.00",
+            "post_investment_liquidity": "6240500000.00",
+            "cumulative_needs": "4032000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "baseline_liquidity": "9143000000.00",
+            "post_investment_liquidity": "6141500000.00",
+            "cumulative_needs": "4627000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "baseline_liquidity": "9087000000.00",
+            "post_investment_liquidity": "6085500000.00",
+            "cumulative_needs": "5087000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "baseline_liquidity": "9026000000.00",
+            "post_investment_liquidity": "6024500000.00",
+            "cumulative_needs": "5689000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "5018500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "5018500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "5018500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "baseline_liquidity": "7923000000.00",
+            "post_investment_liquidity": "4921500000.00",
+            "cumulative_needs": "7471000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "baseline_liquidity": "6199000000.00",
+            "post_investment_liquidity": "3197500000.00",
+            "cumulative_needs": "9555000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "baseline_liquidity": "6146000000.00",
+            "post_investment_liquidity": "3144500000.00",
+            "cumulative_needs": "10137000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "baseline_liquidity": "6039000000.00",
+            "post_investment_liquidity": "3037500000.00",
+            "cumulative_needs": "10544000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "3778500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "3778500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "3778500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "baseline_liquidity": "6711000000.00",
+            "post_investment_liquidity": "3709500000.00",
+            "cumulative_needs": "11527000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "baseline_liquidity": "4819000000.00",
+            "post_investment_liquidity": "1817500000.00",
+            "cumulative_needs": "13852000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "baseline_liquidity": "4719000000.00",
+            "post_investment_liquidity": "1717500000.00",
+            "cumulative_needs": "14493000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "baseline_liquidity": "4672000000.00",
+            "post_investment_liquidity": "1670500000.00",
+            "cumulative_needs": "15090000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-101500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-101500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-101500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "baseline_liquidity": "3670000000.00",
+            "post_investment_liquidity": "668500000.00",
+            "cumulative_needs": "17945000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "baseline_liquidity": "3606000000.00",
+            "post_investment_liquidity": "604500000.00",
+            "cumulative_needs": "18335000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "baseline_liquidity": "3500000000.00",
+            "post_investment_liquidity": "498500000.00",
+            "cumulative_needs": "18885000000.00"
+          }
+        ],
+        "investment_metrics": {
+          "total_invested": "3000000000",
+          "weighted_gross_yield_pct": "5.7762",
+          "weighted_net_yield_pct": "5.5643",
+          "total_fees": "1500000.00",
+          "residual_liquidity_end_of_horizon": "498500000.00"
+        },
+        "constraint_breaches": [
+          {
+            "code": "MIN_LIQUIDITY_FLOOR",
+            "severity": "breach",
+            "message": "Point bas de -102 M FCFA à J+25 (29/01/2027), sous le seuil de 500 M FCFA.",
+            "metric_value": "-101500000.00",
+            "threshold_value": "500000000"
+          }
+        ],
+        "assumptions": [
+          "Comparé au scénario sans placement : liquidité résiduelle à J+30 de 499 M FCFA contre 3,5 Md FCFA.",
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)"
+        ],
+        "calculation_version": "0.1.0",
+        "generated_at": "2026-12-30T18:36:38.889300Z"
+      },
+      "brief": {
+        "brief_id": "DB-FIX",
+        "scenario_id": "FIX",
+        "entity_id": "BQ-A",
+        "as_of_date": "2027-01-04",
+        "generated_at": "2026-12-30T18:36:38.889300Z",
+        "calculation_version": "0.1.0",
+        "constraints_version": "v0.1-demo",
+        "opening_situation": {
+          "available_liquidity": "10000000000",
+          "mobilizable_liquidity": "8000000000.00",
+          "horizon_days": 30,
+          "total_inflows": "12385000000.00",
+          "total_outflows": "18885000000.00"
+        },
+        "data_sources": [
+          "gold.cash_position : synthetic_treasury_v1_20270104 (données fictives)",
+          "gold.cash_flow : synthetic_treasury_v1_20270104 (52 flux)"
+        ],
+        "assumptions": [
+          "Comparé au scénario sans placement : liquidité résiduelle à J+30 de 499 M FCFA contre 3,5 Md FCFA.",
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)",
+          "HYPOTHESE_DEMO : résistance testée sur une baisse uniforme des encaissements estimés"
+        ],
+        "compared_options": [
+          {
+            "label": "Sans placement",
+            "total_invested": "0",
+            "net_interest": "0",
+            "net_yield_pct": "0",
+            "lowest_liquidity": "2900000000.00",
+            "lowest_date": "2027-01-29",
+            "residual_liquidity_end_of_horizon": "3500000000.00",
+            "status": "tenable"
+          },
+          {
+            "label": "3,0 Md FCFA en BTA 91 jours",
+            "total_invested": "3000000000",
+            "net_interest": "40796370.37",
+            "net_yield_pct": "5.5643",
+            "lowest_liquidity": "-101500000.00",
+            "lowest_date": "2027-01-29",
+            "residual_liquidity_end_of_horizon": "498500000.00",
+            "status": "breach"
+          }
+        ],
+        "impacts": {
+          "net_interest": "40796370.37",
+          "lowest_liquidity_delta": "-3001500000.00",
+          "residual_liquidity_delta": "-3001500000.00"
+        },
+        "stress_test": {
+          "points": [
+            {
+              "shock_pct": "5",
+              "lowest_liquidity": "-511300000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "10",
+              "lowest_liquidity": "-921100000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            },
+            {
+              "shock_pct": "20",
+              "lowest_liquidity": "-1740700000.00",
+              "lowest_day": 25,
+              "below_floor": true
+            }
+          ],
+          "max_supported_drop_pct": "0.0"
+        },
+        "constraint_breaches": [
+          {
+            "code": "MIN_LIQUIDITY_FLOOR",
+            "severity": "breach",
+            "message": "Point bas de -102 M FCFA à J+25 (29/01/2027), sous le seuil de 500 M FCFA.",
+            "metric_value": "-101500000.00",
+            "threshold_value": "500000000"
+          }
+        ],
+        "limits": [
+          "Conventions BTA et OTA issues de documents BEAC de 2020, non validées par un spécialiste.",
+          "Seuil de liquidité fictif : ce n'est pas un ratio COBAC.",
+          "Projection des flux connus, et non prévision : aucune marge d'incertitude.",
+          "Jours fériés, fiscalité et coût de financement ignorés.",
+          "Aide à la décision : aucun ordre n'est transmis, la décision revient à un responsable."
+        ],
+        "status": "draft",
+        "validator_id": null,
+        "validated_at": null,
+        "validator_comment": null
+      }
+    },
+    "9000000000": {
+      "result": {
+        "scenario_id": "FIX",
+        "liquidity_by_horizon": [
+          {
+            "horizon_day": 0,
+            "projected_date": "2027-01-04",
+            "baseline_liquidity": "10000000000",
+            "post_investment_liquidity": "995500000.00",
+            "cumulative_needs": "0"
+          },
+          {
+            "horizon_day": 1,
+            "projected_date": "2027-01-05",
+            "baseline_liquidity": "9947000000.00",
+            "post_investment_liquidity": "942500000.00",
+            "cumulative_needs": "530000000.00"
+          },
+          {
+            "horizon_day": 2,
+            "projected_date": "2027-01-06",
+            "baseline_liquidity": "8343000000.00",
+            "post_investment_liquidity": "-661500000.00",
+            "cumulative_needs": "2576000000.00"
+          },
+          {
+            "horizon_day": 3,
+            "projected_date": "2027-01-07",
+            "baseline_liquidity": "8254000000.00",
+            "post_investment_liquidity": "-750500000.00",
+            "cumulative_needs": "3017000000.00"
+          },
+          {
+            "horizon_day": 4,
+            "projected_date": "2027-01-08",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "-868500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 5,
+            "projected_date": "2027-01-09",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "-868500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 6,
+            "projected_date": "2027-01-10",
+            "baseline_liquidity": "8136000000.00",
+            "post_investment_liquidity": "-868500000.00",
+            "cumulative_needs": "3453000000.00"
+          },
+          {
+            "horizon_day": 7,
+            "projected_date": "2027-01-11",
+            "baseline_liquidity": "9242000000.00",
+            "post_investment_liquidity": "237500000.00",
+            "cumulative_needs": "4032000000.00"
+          },
+          {
+            "horizon_day": 8,
+            "projected_date": "2027-01-12",
+            "baseline_liquidity": "9143000000.00",
+            "post_investment_liquidity": "138500000.00",
+            "cumulative_needs": "4627000000.00"
+          },
+          {
+            "horizon_day": 9,
+            "projected_date": "2027-01-13",
+            "baseline_liquidity": "9087000000.00",
+            "post_investment_liquidity": "82500000.00",
+            "cumulative_needs": "5087000000.00"
+          },
+          {
+            "horizon_day": 10,
+            "projected_date": "2027-01-14",
+            "baseline_liquidity": "9026000000.00",
+            "post_investment_liquidity": "21500000.00",
+            "cumulative_needs": "5689000000.00"
+          },
+          {
+            "horizon_day": 11,
+            "projected_date": "2027-01-15",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "-984500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 12,
+            "projected_date": "2027-01-16",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "-984500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 13,
+            "projected_date": "2027-01-17",
+            "baseline_liquidity": "8020000000.00",
+            "post_investment_liquidity": "-984500000.00",
+            "cumulative_needs": "7053000000.00"
+          },
+          {
+            "horizon_day": 14,
+            "projected_date": "2027-01-18",
+            "baseline_liquidity": "7923000000.00",
+            "post_investment_liquidity": "-1081500000.00",
+            "cumulative_needs": "7471000000.00"
+          },
+          {
+            "horizon_day": 15,
+            "projected_date": "2027-01-19",
+            "baseline_liquidity": "6199000000.00",
+            "post_investment_liquidity": "-2805500000.00",
+            "cumulative_needs": "9555000000.00"
+          },
+          {
+            "horizon_day": 16,
+            "projected_date": "2027-01-20",
+            "baseline_liquidity": "6146000000.00",
+            "post_investment_liquidity": "-2858500000.00",
+            "cumulative_needs": "10137000000.00"
+          },
+          {
+            "horizon_day": 17,
+            "projected_date": "2027-01-21",
+            "baseline_liquidity": "6039000000.00",
+            "post_investment_liquidity": "-2965500000.00",
+            "cumulative_needs": "10544000000.00"
+          },
+          {
+            "horizon_day": 18,
+            "projected_date": "2027-01-22",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "-2224500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 19,
+            "projected_date": "2027-01-23",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "-2224500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 20,
+            "projected_date": "2027-01-24",
+            "baseline_liquidity": "6780000000.00",
+            "post_investment_liquidity": "-2224500000.00",
+            "cumulative_needs": "10953000000.00"
+          },
+          {
+            "horizon_day": 21,
+            "projected_date": "2027-01-25",
+            "baseline_liquidity": "6711000000.00",
+            "post_investment_liquidity": "-2293500000.00",
+            "cumulative_needs": "11527000000.00"
+          },
+          {
+            "horizon_day": 22,
+            "projected_date": "2027-01-26",
+            "baseline_liquidity": "4819000000.00",
+            "post_investment_liquidity": "-4185500000.00",
+            "cumulative_needs": "13852000000.00"
+          },
+          {
+            "horizon_day": 23,
+            "projected_date": "2027-01-27",
+            "baseline_liquidity": "4719000000.00",
+            "post_investment_liquidity": "-4285500000.00",
+            "cumulative_needs": "14493000000.00"
+          },
+          {
+            "horizon_day": 24,
+            "projected_date": "2027-01-28",
+            "baseline_liquidity": "4672000000.00",
+            "post_investment_liquidity": "-4332500000.00",
+            "cumulative_needs": "15090000000.00"
+          },
+          {
+            "horizon_day": 25,
+            "projected_date": "2027-01-29",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-6104500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 26,
+            "projected_date": "2027-01-30",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-6104500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 27,
+            "projected_date": "2027-01-31",
+            "baseline_liquidity": "2900000000.00",
+            "post_investment_liquidity": "-6104500000.00",
+            "cumulative_needs": "17296000000.00"
+          },
+          {
+            "horizon_day": 28,
+            "projected_date": "2027-02-01",
+            "baseline_liquidity": "3670000000.00",
+            "post_investment_liquidity": "-5334500000.00",
+            "cumulative_needs": "17945000000.00"
+          },
+          {
+            "horizon_day": 29,
+            "projected_date": "2027-02-02",
+            "baseline_liquidity": "3606000000.00",
+            "post_investment_liquidity": "-5398500000.00",
+            "cumulative_needs": "18335000000.00"
+          },
+          {
+            "horizon_day": 30,
+            "projected_date": "2027-02-03",
+            "baseline_liquidity": "3500000000.00",
+            "post_investment_liquidity": "-5504500000.00",
+            "cumulative_needs": "18885000000.00"
+          }
+        ],
+        "investment_metrics": {
+          "total_invested": "9000000000",
+          "weighted_gross_yield_pct": "5.7762",
+          "weighted_net_yield_pct": "5.5643",
+          "total_fees": "4500000.00",
+          "residual_liquidity_end_of_horizon": "-5504500000.00"
+        },
+        "constraint_breaches": [
+          {
+            "code": "MAX_MOBILIZABLE_LIQUIDITY",
+            "severity": "breach",
+            "message": "Placement bloqué : 9,0 Md FCFA à payer, frais compris, pour 8,0 Md FCFA mobilisables.",
+            "metric_value": "9004500000.00",
+            "threshold_value": "8000000000.00"
+          },
+          {
+            "code": "MIN_LIQUIDITY_FLOOR",
+            "severity": "breach",
+            "message": "Point bas de -6,1 Md FCFA à J+25 (29/01/2027), sous le seuil de 500 M FCFA ; premier passage sous le seuil à J+2.",
+            "metric_value": "-6104500000.00",
+            "threshold_value": "500000000"
+          }
+        ],
+        "assumptions": [
+          "Comparé au scénario sans placement : liquidité résiduelle à J+30 de -5,5 Md FCFA contre 3,5 Md FCFA.",
+          "A_VALIDER_METIER : BTA à intérêts précomptés sur le nominal, base ACT/360",
+          "A_VALIDER_METIER : OTA à coupon annuel (année de 365 ou 366 jours), remboursé in fine",
+          "HYPOTHESE_DEMO : OTA acheté au pair, sans coupon couru",
+          "HYPOTHESE_DEMO : frais proportionnels au montant investi, payés à J0",
+          "HYPOTHESE_DEMO : rendements actuariels base 365, pour comparer BTA et OTA",
+          "HYPOTHESE_DEMO : fiscalité, coût de financement et arrondi au titre entier ignorés",
+          "HYPOTHESE_DEMO : position d'ouverture, les flux du jour d'arrêté comptent dans J0",
+          "HYPOTHESE_DEMO : placements réglés à J0, coupons et remboursement disponibles le jour même",
+          "HYPOTHESE_DEMO : flux supposés certains, sans marge d'incertitude ni jours fériés",
+          "HYPOTHESE_DEMO : seuil minimal de 500 M FCFA (v0.1-demo)"
+        ],
+        "calculation_version": "0.1.0",
+        "generated_at": "2026-12-30T18:36:38.896024Z"
+      },
+      "brief": null
+    }
+  },
+  "market": {
+    "curves": [
+      {
+        "country": "Cameroun",
+        "period_end": "2026-07-31",
+        "points": [
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "3 mois",
+            "rank": 1,
+            "tenor_days": 91,
+            "period_end": "2026-07-31",
+            "value": "6.2800",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "6 mois",
+            "rank": 2,
+            "tenor_days": 182,
+            "period_end": "2026-07-31",
+            "value": "7.0900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "1 an",
+            "rank": 3,
+            "tenor_days": 365,
+            "period_end": "2026-07-31",
+            "value": "8.1800",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "1,5 an",
+            "rank": 4,
+            "tenor_days": 548,
+            "period_end": "2026-07-31",
+            "value": "8.8200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "2 ans",
+            "rank": 5,
+            "tenor_days": 730,
+            "period_end": "2026-07-31",
+            "value": "9.1900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "3 ans",
+            "rank": 6,
+            "tenor_days": 1095,
+            "period_end": "2026-07-31",
+            "value": "9.5200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "3,5 ans",
+            "rank": 7,
+            "tenor_days": 1278,
+            "period_end": "2026-07-31",
+            "value": "9.5900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "4 ans",
+            "rank": 8,
+            "tenor_days": 1461,
+            "period_end": "2026-07-31",
+            "value": "9.6200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "5 ans",
+            "rank": 9,
+            "tenor_days": 1826,
+            "period_end": "2026-07-31",
+            "value": "9.6500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "6 ans",
+            "rank": 10,
+            "tenor_days": 2191,
+            "period_end": "2026-07-31",
+            "value": "9.6500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "7 ans",
+            "rank": 11,
+            "tenor_days": 2557,
+            "period_end": "2026-07-31",
+            "value": "9.6400",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "8 ans",
+            "rank": 12,
+            "tenor_days": 2922,
+            "period_end": "2026-07-31",
+            "value": "9.6400",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "9 ans",
+            "rank": 13,
+            "tenor_days": 3287,
+            "period_end": "2026-07-31",
+            "value": "9.6300",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics camerounais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Camerounais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Cameroun",
+            "item": "10 ans",
+            "rank": 14,
+            "tenor_days": 3652,
+            "period_end": "2026-07-31",
+            "value": "9.6200",
+            "unit": "pct"
+          }
+        ],
+        "slope_pct": "1.4400"
+      },
+      {
+        "country": "Congo",
+        "period_end": "2026-07-31",
+        "points": [
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "3 mois",
+            "rank": 1,
+            "tenor_days": 91,
+            "period_end": "2026-07-31",
+            "value": "6.4200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "6 mois",
+            "rank": 2,
+            "tenor_days": 182,
+            "period_end": "2026-07-31",
+            "value": "7.7300",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "1 an",
+            "rank": 3,
+            "tenor_days": 365,
+            "period_end": "2026-07-31",
+            "value": "9.5900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "1,5 an",
+            "rank": 4,
+            "tenor_days": 548,
+            "period_end": "2026-07-31",
+            "value": "10.7800",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "2 ans",
+            "rank": 5,
+            "tenor_days": 730,
+            "period_end": "2026-07-31",
+            "value": "11.5500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "3 ans",
+            "rank": 6,
+            "tenor_days": 1095,
+            "period_end": "2026-07-31",
+            "value": "12.4100",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "3,5 ans",
+            "rank": 7,
+            "tenor_days": 1278,
+            "period_end": "2026-07-31",
+            "value": "12.6500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "4 ans",
+            "rank": 8,
+            "tenor_days": 1461,
+            "period_end": "2026-07-31",
+            "value": "12.8200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "5 ans",
+            "rank": 9,
+            "tenor_days": 1826,
+            "period_end": "2026-07-31",
+            "value": "13.0400",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "6 ans",
+            "rank": 10,
+            "tenor_days": 2191,
+            "period_end": "2026-07-31",
+            "value": "13.1800",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "7 ans",
+            "rank": 11,
+            "tenor_days": 2557,
+            "period_end": "2026-07-31",
+            "value": "13.2700",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "8 ans",
+            "rank": 12,
+            "tenor_days": 2922,
+            "period_end": "2026-07-31",
+            "value": "13.3400",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "9 ans",
+            "rank": 13,
+            "tenor_days": 3287,
+            "period_end": "2026-07-31",
+            "value": "13.3900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics congolais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Congolais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Congo",
+            "item": "10 ans",
+            "rank": 14,
+            "tenor_days": 3652,
+            "period_end": "2026-07-31",
+            "value": "13.4300",
+            "unit": "pct"
+          }
+        ],
+        "slope_pct": "3.8400"
+      },
+      {
+        "country": "Gabon",
+        "period_end": "2026-07-31",
+        "points": [
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "3 mois",
+            "rank": 1,
+            "tenor_days": 91,
+            "period_end": "2026-07-31",
+            "value": "5.8900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "6 mois",
+            "rank": 2,
+            "tenor_days": 182,
+            "period_end": "2026-07-31",
+            "value": "7.4500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "1 an",
+            "rank": 3,
+            "tenor_days": 365,
+            "period_end": "2026-07-31",
+            "value": "9.2600",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "1,5 an",
+            "rank": 4,
+            "tenor_days": 548,
+            "period_end": "2026-07-31",
+            "value": "9.9900",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "2 ans",
+            "rank": 5,
+            "tenor_days": 730,
+            "period_end": "2026-07-31",
+            "value": "10.1500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "3 ans",
+            "rank": 6,
+            "tenor_days": 1095,
+            "period_end": "2026-07-31",
+            "value": "9.7600",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "3,5 ans",
+            "rank": 7,
+            "tenor_days": 1278,
+            "period_end": "2026-07-31",
+            "value": "9.4600",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "4 ans",
+            "rank": 8,
+            "tenor_days": 1461,
+            "period_end": "2026-07-31",
+            "value": "9.1500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "5 ans",
+            "rank": 9,
+            "tenor_days": 1826,
+            "period_end": "2026-07-31",
+            "value": "8.6000",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "6 ans",
+            "rank": 10,
+            "tenor_days": 2191,
+            "period_end": "2026-07-31",
+            "value": "8.1500",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "7 ans",
+            "rank": 11,
+            "tenor_days": 2557,
+            "period_end": "2026-07-31",
+            "value": "7.8100",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "8 ans",
+            "rank": 12,
+            "tenor_days": 2922,
+            "period_end": "2026-07-31",
+            "value": "7.5400",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "9 ans",
+            "rank": 13,
+            "tenor_days": 3287,
+            "period_end": "2026-07-31",
+            "value": "7.3200",
+            "unit": "pct"
+          },
+          {
+            "source_name": "BEAC, courbe des titres publics gabonais, juillet 2026",
+            "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Courbe-des-taux-de-rendement-des-titres-publics-Gabonais-juillet-26.pdf",
+            "retrieved_on": "2026-12-30",
+            "is_synthetic": false,
+            "series": "yield_curve",
+            "country": "Gabon",
+            "item": "10 ans",
+            "rank": 14,
+            "tenor_days": 3652,
+            "period_end": "2026-07-31",
+            "value": "7.1500",
+            "unit": "pct"
+          }
+        ],
+        "slope_pct": "-2.1100"
+      }
+    ],
+    "money_rates": [
+      {
+        "source_name": "Financial Afrik, Comité de politique monétaire du 14 décembre 2026",
+        "source_url": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "money_rate",
+        "country": "CEMAC",
+        "item": "TIAO",
+        "rank": 1,
+        "tenor_days": null,
+        "period_end": "2026-12-14",
+        "value": "4.5000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Financial Afrik, Comité de politique monétaire du 14 décembre 2026",
+        "source_url": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "money_rate",
+        "country": "CEMAC",
+        "item": "facilite_pret_marginal",
+        "rank": 2,
+        "tenor_days": null,
+        "period_end": "2026-12-14",
+        "value": "5.7500",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Financial Afrik, Comité de politique monétaire du 14 décembre 2026",
+        "source_url": "https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "money_rate",
+        "country": "CEMAC",
+        "item": "facilite_depot",
+        "rank": 3,
+        "tenor_days": null,
+        "period_end": "2026-12-14",
+        "value": "0.0000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Waramina, communiqué BEAC de l'opération n° 49",
+        "source_url": "https://waramina.com/cemac-beac-opil-49-injection-900-milliards-taux-interbancaire-5-27",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "money_rate",
+        "country": "CEMAC",
+        "item": "cout_moyen_refinancement",
+        "rank": 4,
+        "tenor_days": null,
+        "period_end": "2026-12-08",
+        "value": "5.0200",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Waramina, communiqué BEAC de l'opération n° 49",
+        "source_url": "https://waramina.com/cemac-beac-opil-49-injection-900-milliards-taux-interbancaire-5-27",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "money_rate",
+        "country": "CEMAC",
+        "item": "interbancaire_7_jours",
+        "rank": 5,
+        "tenor_days": null,
+        "period_end": "2026-12-08",
+        "value": "5.2700",
+        "unit": "pct"
+      }
+    ],
+    "auctions": [
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Tchad)",
+          "source_url": "https://www.sikafinance.com/marches/cemac-le-cameroun-le-gabon-le-tchad-et-le-congo-en-concurrence-pour-lever-jusqua-169-5-milliards-fcfa-sur-le-marche-des-titres-publics_66379",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "TC-2026-12-09-OTA-10",
+          "country": "Tchad",
+          "auction_date": "2026-12-09",
+          "instrument_type": "OTA",
+          "tenor_label": "non précisée",
+          "amount_sought": "20000000000.00",
+          "amount_bid": "25000000000.00",
+          "amount_awarded": "20000000000.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": "125.0",
+        "awarded_pct": "100.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-12-09-BTA-09",
+          "country": "Gabon",
+          "auction_date": "2026-12-09",
+          "instrument_type": "BTA",
+          "tenor_label": "26 semaines",
+          "amount_sought": "15000000000.00",
+          "amount_bid": "3200000000.00",
+          "amount_awarded": "2200000000.00",
+          "avg_rate_pct": "6.5000",
+          "avg_yield_pct": null
+        },
+        "bid_pct": "21.3",
+        "awarded_pct": "14.7"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-12-09-BTA-08",
+          "country": "Gabon",
+          "auction_date": "2026-12-09",
+          "instrument_type": "BTA",
+          "tenor_label": "13 semaines",
+          "amount_sought": "15000000000.00",
+          "amount_bid": "102000000.00",
+          "amount_awarded": "0.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": "0.7",
+        "awarded_pct": "0.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Tchad)",
+          "source_url": "https://www.sikafinance.com/marches/cemac-le-cameroun-le-gabon-le-tchad-et-le-congo-en-concurrence-pour-lever-jusqua-169-5-milliards-fcfa-sur-le-marche-des-titres-publics_66379",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "TC-2026-12-02-OTA-07",
+          "country": "Tchad",
+          "auction_date": "2026-12-02",
+          "instrument_type": "OTA",
+          "tenor_label": "7 ans",
+          "amount_sought": "18000000000.00",
+          "amount_bid": null,
+          "amount_awarded": "17400000000.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": null,
+        "awarded_pct": "96.7"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-12-02-OTA-06",
+          "country": "Gabon",
+          "auction_date": "2026-12-02",
+          "instrument_type": "OTA",
+          "tenor_label": "échéance avril 2027",
+          "amount_sought": "20000000000.00",
+          "amount_bid": null,
+          "amount_awarded": "20000000000.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": null,
+        "awarded_pct": "100.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-12-02-OTA-05",
+          "country": "Gabon",
+          "auction_date": "2026-12-02",
+          "instrument_type": "OTA",
+          "tenor_label": "2 ans",
+          "amount_sought": "20000000000.00",
+          "amount_bid": null,
+          "amount_awarded": "1600000000.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": null,
+        "awarded_pct": "8.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-12-02-BTA-04",
+          "country": "Gabon",
+          "auction_date": "2026-12-02",
+          "instrument_type": "BTA",
+          "tenor_label": "52 semaines",
+          "amount_sought": "15000000000.00",
+          "amount_bid": null,
+          "amount_awarded": "0.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": null
+        },
+        "bid_pct": null,
+        "awarded_pct": "0.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la Direction générale du Trésor (Cameroun)",
+          "source_url": "https://www.sikafinance.com/marches/cameroun-le-tresor-revient-chercher-40-milliards-fcfa-sur-le-marche-des-titres-publics-apres-une-adjudication-infructueuse-a-52-semaines_66179",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "CA-2026-11-30-BTA-03",
+          "country": "Cameroun",
+          "auction_date": "2026-11-30",
+          "instrument_type": "BTA",
+          "tenor_label": "52 semaines",
+          "amount_sought": "25000000000.00",
+          "amount_bid": "14200000000.00",
+          "amount_awarded": "14000000000.00",
+          "avg_rate_pct": "6.7000",
+          "avg_yield_pct": "7.2000"
+        },
+        "bid_pct": "56.8",
+        "awarded_pct": "56.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la Direction générale du Trésor (Cameroun)",
+          "source_url": "https://www.sikafinance.com/marches/cameroun-le-tresor-revient-chercher-40-milliards-fcfa-sur-le-marche-des-titres-publics-apres-une-adjudication-infructueuse-a-52-semaines_66179",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "CA-2026-11-30-BTA-02",
+          "country": "Cameroun",
+          "auction_date": "2026-11-30",
+          "instrument_type": "BTA",
+          "tenor_label": "26 semaines",
+          "amount_sought": "20000000000.00",
+          "amount_bid": "23100000000.00",
+          "amount_awarded": "20000000000.00",
+          "avg_rate_pct": null,
+          "avg_yield_pct": "7.1000"
+        },
+        "bid_pct": "115.5",
+        "awarded_pct": "100.0"
+      },
+      {
+        "auction": {
+          "source_name": "Sika Finance, d'après la BEAC (Gabon)",
+          "source_url": "https://www.sikafinance.com/marches/le-gabon-essuie-un-nouveau-revers-sur-le-marche-des-titres-publics-avec-seulement-2-2-milliards-fcfa-leves-sur-30-milliards-recherches_66370",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "auction_id": "GA-2026-11-25-BTA-01",
+          "country": "Gabon",
+          "auction_date": "2026-11-25",
+          "instrument_type": "BTA",
+          "tenor_label": "26 semaines",
+          "amount_sought": "17500000000.00",
+          "amount_bid": "15000000000.00",
+          "amount_awarded": null,
+          "avg_rate_pct": "6.5000",
+          "avg_yield_pct": null
+        },
+        "bid_pct": "85.7",
+        "awarded_pct": null
+      }
+    ],
+    "primary_rates": [
+      {
+        "source_name": "Direction générale du Trésor (France), d'après la BEAC",
+        "source_url": "https://www.tresor.economie.gouv.fr/Articles/7de989e0-1ea8-4283-b074-ba919bc6cc95/files/d73cd407-7e5b-440c-a098-62e0be0161f7",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "CEMAC",
+        "item": "BTA",
+        "rank": 1,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "6.6400",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Direction générale du Trésor (France), d'après la BEAC",
+        "source_url": "https://www.tresor.economie.gouv.fr/Articles/7de989e0-1ea8-4283-b074-ba919bc6cc95/files/d73cd407-7e5b-440c-a098-62e0be0161f7",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "CEMAC",
+        "item": "OTA",
+        "rank": 2,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "9.6900",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Investir au Cameroun, d'après la BEAC",
+        "source_url": "https://www.investiraucameroun.com/finance/1311-24108-ota-le-taux-de-participation-aux-emprunts-du-cameroun-passe-sous-la-barre-de-15-traduisant-un-desinteret-des-svt",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "Cameroun",
+        "item": "OTA",
+        "rank": 3,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "8.0000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Investir au Cameroun, d'après la BEAC",
+        "source_url": "https://www.investiraucameroun.com/finance/1311-24108-ota-le-taux-de-participation-aux-emprunts-du-cameroun-passe-sous-la-barre-de-15-traduisant-un-desinteret-des-svt",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "Congo",
+        "item": "OTA",
+        "rank": 4,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "11.3900",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Investir au Cameroun, d'après la BEAC",
+        "source_url": "https://www.investiraucameroun.com/finance/1311-24108-ota-le-taux-de-participation-aux-emprunts-du-cameroun-passe-sous-la-barre-de-15-traduisant-un-desinteret-des-svt",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "Gabon",
+        "item": "OTA",
+        "rank": 5,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "11.4000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Direction générale du Trésor (France), d'après la BEAC",
+        "source_url": "https://www.tresor.economie.gouv.fr/Articles/7de989e0-1ea8-4283-b074-ba919bc6cc95/files/d73cd407-7e5b-440c-a098-62e0be0161f7",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_rate",
+        "country": "Tchad",
+        "item": "OTA",
+        "rank": 6,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "13.1800",
+        "unit": "pct"
+      }
+    ],
+    "primary_coverage": [
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "CEMAC",
+        "item": "BTA",
+        "rank": 1,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "65.8300",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "CEMAC",
+        "item": "OTA",
+        "rank": 2,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "77.7900",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Cameroun",
+        "item": "BTA",
+        "rank": 3,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "68.4800",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Cameroun",
+        "item": "OTA",
+        "rank": 4,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "100.0000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Congo",
+        "item": "BTA",
+        "rank": 5,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "43.8800",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Congo",
+        "item": "OTA",
+        "rank": 6,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "81.3200",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Gabon",
+        "item": "OTA",
+        "rank": 7,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "71.4900",
+        "unit": "pct"
+      },
+      {
+        "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+        "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "primary_coverage",
+        "country": "Tchad",
+        "item": "OTA",
+        "rank": 8,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "37.9100",
+        "unit": "pct"
+      }
+    ],
+    "outstanding": [
+      {
+        "source_name": "Direction générale du Trésor (France), d'après la BEAC",
+        "source_url": "https://www.tresor.economie.gouv.fr/Articles/7de989e0-1ea8-4283-b074-ba919bc6cc95/files/d73cd407-7e5b-440c-a098-62e0be0161f7",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "outstanding",
+        "country": "CEMAC",
+        "item": "encours",
+        "rank": 1,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "11016.7000",
+        "unit": "md_fcfa"
+      },
+      {
+        "source_name": "OnlyBenki, d'après la BEAC (n° 62)",
+        "source_url": "https://onlybenki.com/cemac-classement-encours-titres-publics-septembre-2026/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "outstanding",
+        "country": "Gabon",
+        "item": "encours",
+        "rank": 2,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "3663.4000",
+        "unit": "md_fcfa"
+      },
+      {
+        "source_name": "OnlyBenki, d'après la BEAC (n° 62)",
+        "source_url": "https://onlybenki.com/cemac-classement-encours-titres-publics-septembre-2026/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "outstanding",
+        "country": "Congo",
+        "item": "encours",
+        "rank": 3,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "3038.0000",
+        "unit": "md_fcfa"
+      },
+      {
+        "source_name": "OnlyBenki, d'après la BEAC (n° 62)",
+        "source_url": "https://onlybenki.com/cemac-classement-encours-titres-publics-septembre-2026/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "outstanding",
+        "country": "Cameroun",
+        "item": "encours",
+        "rank": 4,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "2184.4000",
+        "unit": "md_fcfa"
+      },
+      {
+        "source_name": "OnlyBenki, d'après la BEAC (n° 62)",
+        "source_url": "https://onlybenki.com/cemac-classement-encours-titres-publics-septembre-2026/",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "outstanding",
+        "country": "Tchad",
+        "item": "encours",
+        "rank": 5,
+        "tenor_days": null,
+        "period_end": "2026-09-30",
+        "value": "1258.5000",
+        "unit": "md_fcfa"
+      }
+    ],
+    "holder_shares": [
+      {
+        "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+        "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "holder_share",
+        "country": "CEMAC",
+        "item": "svt",
+        "rank": 1,
+        "tenor_days": null,
+        "period_end": "2026-07-31",
+        "value": "64.4000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+        "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "holder_share",
+        "country": "CEMAC",
+        "item": "investisseurs_institutionnels",
+        "rank": 2,
+        "tenor_days": null,
+        "period_end": "2026-07-31",
+        "value": "20.4000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+        "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "holder_share",
+        "country": "CEMAC",
+        "item": "banques_non_svt",
+        "rank": 3,
+        "tenor_days": null,
+        "period_end": "2026-07-31",
+        "value": "11.3000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+        "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "holder_share",
+        "country": "CEMAC",
+        "item": "particuliers",
+        "rank": 4,
+        "tenor_days": null,
+        "period_end": "2026-07-31",
+        "value": "3.6000",
+        "unit": "pct"
+      },
+      {
+        "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+        "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+        "retrieved_on": "2026-12-30",
+        "is_synthetic": false,
+        "series": "holder_share",
+        "country": "CEMAC",
+        "item": "beac",
+        "rank": 5,
+        "tenor_days": null,
+        "period_end": "2026-07-31",
+        "value": "0.4000",
+        "unit": "pct"
+      }
+    ],
+    "secondary_volumes": [
+      {
+        "item": "achats_ventes",
+        "latest": {
+          "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+          "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "achats_ventes",
+          "rank": 1,
+          "tenor_days": null,
+          "period_end": "2026-09-30",
+          "value": "4287.0000",
+          "unit": "md_fcfa"
+        },
+        "previous": {
+          "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+          "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "achats_ventes",
+          "rank": 1,
+          "tenor_days": null,
+          "period_end": "2026-07-31",
+          "value": "3316.0000",
+          "unit": "md_fcfa"
+        },
+        "since_previous": "971.0000"
+      },
+      {
+        "item": "pensions_livrees",
+        "latest": {
+          "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+          "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "pensions_livrees",
+          "rank": 2,
+          "tenor_days": null,
+          "period_end": "2026-09-30",
+          "value": "10372.5000",
+          "unit": "md_fcfa"
+        },
+        "previous": {
+          "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+          "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "pensions_livrees",
+          "rank": 2,
+          "tenor_days": null,
+          "period_end": "2026-07-31",
+          "value": "7707.2000",
+          "unit": "md_fcfa"
+        },
+        "since_previous": "2665.3000"
+      },
+      {
+        "item": "transferts_franco",
+        "latest": {
+          "source_name": "Sika Finance, d'après la BEAC (n° 62)",
+          "source_url": "https://www.sikafinance.com/marches/cemac-les-echanges-de-titres-bondissent-a-fin-septembre-tandis-que-la-demande-aux-nouvelles-emissions-flechit_65482",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "transferts_franco",
+          "rank": 3,
+          "tenor_days": null,
+          "period_end": "2026-09-30",
+          "value": "6745.6000",
+          "unit": "md_fcfa"
+        },
+        "previous": {
+          "source_name": "BEAC, statistiques mensuelles n° 60, juillet 2026",
+          "source_url": "https://www.beac.int/wp-content/uploads/2021/10/Statistiques-mensuelles-juillet-2026.pdf",
+          "retrieved_on": "2026-12-30",
+          "is_synthetic": false,
+          "series": "secondary_volume",
+          "country": "CEMAC",
+          "item": "transferts_franco",
+          "rank": 3,
+          "tenor_days": null,
+          "period_end": "2026-07-31",
+          "value": "4367.5000",
+          "unit": "md_fcfa"
+        },
+        "since_previous": "2378.1000"
+      }
+    ]
+  },
+  "risk": {
+    "as_of_date": "2027-01-04",
+    "horizon_days": 30,
+    "single_exposure_rule": {
+      "code": "SINGLE_EXPOSURE",
+      "label": "Plus gros client / fonds propres",
+      "authority": "COBAC",
+      "reference": "R-2020/01, art. 1",
+      "bound": "max",
+      "threshold_pct": "25",
+      "evidence": "secondary",
+      "source_url": "https://basereglementaire.com/article-1-cobac-r-2020-01/"
+    },
+    "single_exposure_limits": {
+      "BQ-A": "2500000000.00",
+      "BQ-B": "4500000000.00",
+      "BQ-C": "1150000000.00",
+      "BQ-D": "800000000.00"
+    },
+    "total_exposure": "285850000000.00",
+    "counterparties": [
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-CLIENTS",
+          "counterparty_name": "Particuliers et petites entreprises",
+          "counterparty_type": "retail",
+          "country": "CEMAC"
+        },
+        "amount": "117650000000.00",
+        "share_pct": "41.2",
+        "status": "no_limit",
+        "worst_entity_id": "BQ-A",
+        "worst_own_funds_pct": "357.0",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "35700000000.00",
+            "own_funds_pct": "357.0",
+            "status": "no_limit"
+          },
+          {
+            "entity_id": "BQ-B",
+            "amount": "56300000000.00",
+            "own_funds_pct": "312.8",
+            "status": "no_limit"
+          },
+          {
+            "entity_id": "BQ-C",
+            "amount": "15050000000.00",
+            "own_funds_pct": "327.2",
+            "status": "no_limit"
+          },
+          {
+            "entity_id": "BQ-D",
+            "amount": "10600000000.00",
+            "own_funds_pct": "331.2",
+            "status": "no_limit"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ETAT-GA",
+          "counterparty_name": "État du Gabon",
+          "counterparty_type": "sovereign",
+          "country": "Gabon"
+        },
+        "amount": "62000000000.00",
+        "share_pct": "21.7",
+        "status": "to_confirm",
+        "worst_entity_id": "BQ-B",
+        "worst_own_funds_pct": "322.2",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "4000000000.00",
+            "own_funds_pct": "40.0",
+            "status": "to_confirm"
+          },
+          {
+            "entity_id": "BQ-B",
+            "amount": "58000000000.00",
+            "own_funds_pct": "322.2",
+            "status": "to_confirm"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ETAT-CM",
+          "counterparty_name": "État du Cameroun",
+          "counterparty_type": "sovereign",
+          "country": "Cameroun"
+        },
+        "amount": "38000000000.00",
+        "share_pct": "13.3",
+        "status": "to_confirm",
+        "worst_entity_id": "BQ-A",
+        "worst_own_funds_pct": "320.0",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "32000000000.00",
+            "own_funds_pct": "320.0",
+            "status": "to_confirm"
+          },
+          {
+            "entity_id": "BQ-B",
+            "amount": "6000000000.00",
+            "own_funds_pct": "33.3",
+            "status": "to_confirm"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ETAT-CG",
+          "counterparty_name": "État du Congo",
+          "counterparty_type": "sovereign",
+          "country": "Congo"
+        },
+        "amount": "35000000000.00",
+        "share_pct": "12.2",
+        "status": "to_confirm",
+        "worst_entity_id": "BQ-C",
+        "worst_own_funds_pct": "565.2",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-B",
+            "amount": "9000000000.00",
+            "own_funds_pct": "50.0",
+            "status": "to_confirm"
+          },
+          {
+            "entity_id": "BQ-C",
+            "amount": "26000000000.00",
+            "own_funds_pct": "565.2",
+            "status": "to_confirm"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ETAT-TD",
+          "counterparty_name": "État du Tchad",
+          "counterparty_type": "sovereign",
+          "country": "Tchad"
+        },
+        "amount": "14000000000.00",
+        "share_pct": "4.9",
+        "status": "to_confirm",
+        "worst_entity_id": "BQ-D",
+        "worst_own_funds_pct": "437.5",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-D",
+            "amount": "14000000000.00",
+            "own_funds_pct": "437.5",
+            "status": "to_confirm"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ENT-1",
+          "counterparty_name": "Entreprise 1, énergie",
+          "counterparty_type": "corporate",
+          "country": "Cameroun"
+        },
+        "amount": "5200000000.00",
+        "share_pct": "1.8",
+        "status": "near",
+        "worst_entity_id": "BQ-A",
+        "worst_own_funds_pct": "22.0",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "2200000000.00",
+            "own_funds_pct": "22.0",
+            "status": "near"
+          },
+          {
+            "entity_id": "BQ-B",
+            "amount": "3000000000.00",
+            "own_funds_pct": "16.7",
+            "status": "met"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-BQ-1",
+          "counterparty_name": "Banque confrère 1",
+          "counterparty_type": "bank",
+          "country": "Cameroun"
+        },
+        "amount": "4500000000.00",
+        "share_pct": "1.6",
+        "status": "met",
+        "worst_entity_id": "BQ-B",
+        "worst_own_funds_pct": "16.7",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "1500000000.00",
+            "own_funds_pct": "15.0",
+            "status": "met"
+          },
+          {
+            "entity_id": "BQ-B",
+            "amount": "3000000000.00",
+            "own_funds_pct": "16.7",
+            "status": "met"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-BQ-2",
+          "counterparty_name": "Banque confrère 2",
+          "counterparty_type": "bank",
+          "country": "Gabon"
+        },
+        "amount": "3600000000.00",
+        "share_pct": "1.3",
+        "status": "met",
+        "worst_entity_id": "BQ-C",
+        "worst_own_funds_pct": "15.2",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-B",
+            "amount": "2500000000.00",
+            "own_funds_pct": "13.9",
+            "status": "met"
+          },
+          {
+            "entity_id": "BQ-C",
+            "amount": "700000000.00",
+            "own_funds_pct": "15.2",
+            "status": "met"
+          },
+          {
+            "entity_id": "BQ-D",
+            "amount": "400000000.00",
+            "own_funds_pct": "12.5",
+            "status": "met"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ENT-4",
+          "counterparty_name": "Entreprise 4, télécoms",
+          "counterparty_type": "corporate",
+          "country": "Gabon"
+        },
+        "amount": "2500000000.00",
+        "share_pct": "0.9",
+        "status": "met",
+        "worst_entity_id": "BQ-B",
+        "worst_own_funds_pct": "13.9",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-B",
+            "amount": "2500000000.00",
+            "own_funds_pct": "13.9",
+            "status": "met"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ENT-2",
+          "counterparty_name": "Entreprise 2, BTP",
+          "counterparty_type": "corporate",
+          "country": "Congo"
+        },
+        "amount": "1400000000.00",
+        "share_pct": "0.5",
+        "status": "breach",
+        "worst_entity_id": "BQ-C",
+        "worst_own_funds_pct": "30.4",
+        "excess": "250000000.00",
+        "by_entity": [
+          {
+            "entity_id": "BQ-C",
+            "amount": "1400000000.00",
+            "own_funds_pct": "30.4",
+            "status": "breach"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ENT-3",
+          "counterparty_name": "Entreprise 3, négoce",
+          "counterparty_type": "corporate",
+          "country": "Cameroun"
+        },
+        "amount": "1300000000.00",
+        "share_pct": "0.5",
+        "status": "met",
+        "worst_entity_id": "BQ-A",
+        "worst_own_funds_pct": "13.0",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-A",
+            "amount": "1300000000.00",
+            "own_funds_pct": "13.0",
+            "status": "met"
+          }
+        ]
+      },
+      {
+        "counterparty": {
+          "is_synthetic": true,
+          "counterparty_id": "CP-ENT-5",
+          "counterparty_name": "Entreprise 5, agro-industrie",
+          "counterparty_type": "corporate",
+          "country": "Tchad"
+        },
+        "amount": "700000000.00",
+        "share_pct": "0.2",
+        "status": "near",
+        "worst_entity_id": "BQ-D",
+        "worst_own_funds_pct": "21.9",
+        "excess": "0",
+        "by_entity": [
+          {
+            "entity_id": "BQ-D",
+            "amount": "700000000.00",
+            "own_funds_pct": "21.9",
+            "status": "near"
+          }
+        ]
+      }
+    ],
+    "group_loans": {
+      "entity_id": null,
+      "total": "128750000000.00",
+      "classes": [
+        {
+          "loan_class": "performing",
+          "amount": "113700000000.00",
+          "share_pct": "88.3"
+        },
+        {
+          "loan_class": "overdue",
+          "amount": "9050000000.00",
+          "share_pct": "7.0"
+        },
+        {
+          "loan_class": "doubtful",
+          "amount": "6000000000.00",
+          "share_pct": "4.7"
+        }
+      ],
+      "distressed_amount": "15050000000.00",
+      "distressed_pct": "11.7",
+      "doubtful_pct": "4.7",
+      "doubtful_provisions": "2850000000.00",
+      "required_provisions": "2650000000.00",
+      "provision_gap": "150000000.00"
+    },
+    "entity_loans": [
+      {
+        "entity_id": "BQ-A",
+        "total": "39200000000.00",
+        "classes": [
+          {
+            "loan_class": "performing",
+            "amount": "35000000000.00",
+            "share_pct": "89.3"
+          },
+          {
+            "loan_class": "overdue",
+            "amount": "3300000000.00",
+            "share_pct": "8.4"
+          },
+          {
+            "loan_class": "doubtful",
+            "amount": "900000000.00",
+            "share_pct": "2.3"
+          }
+        ],
+        "distressed_amount": "4200000000.00",
+        "distressed_pct": "10.7",
+        "doubtful_pct": "2.3",
+        "doubtful_provisions": "520000000.00",
+        "required_provisions": "450000000.00",
+        "provision_gap": "0"
+      },
+      {
+        "entity_id": "BQ-B",
+        "total": "61800000000.00",
+        "classes": [
+          {
+            "loan_class": "performing",
+            "amount": "57500000000.00",
+            "share_pct": "93.0"
+          },
+          {
+            "loan_class": "overdue",
+            "amount": "2700000000.00",
+            "share_pct": "4.4"
+          },
+          {
+            "loan_class": "doubtful",
+            "amount": "1600000000.00",
+            "share_pct": "2.6"
+          }
+        ],
+        "distressed_amount": "4300000000.00",
+        "distressed_pct": "7.0",
+        "doubtful_pct": "2.6",
+        "doubtful_provisions": "1050000000.00",
+        "required_provisions": "800000000.00",
+        "provision_gap": "0"
+      },
+      {
+        "entity_id": "BQ-C",
+        "total": "16450000000.00",
+        "classes": [
+          {
+            "loan_class": "performing",
+            "amount": "12000000000.00",
+            "share_pct": "72.9"
+          },
+          {
+            "loan_class": "overdue",
+            "amount": "1550000000.00",
+            "share_pct": "9.4"
+          },
+          {
+            "loan_class": "doubtful",
+            "amount": "2900000000.00",
+            "share_pct": "17.6"
+          }
+        ],
+        "distressed_amount": "4450000000.00",
+        "distressed_pct": "27.1",
+        "doubtful_pct": "17.6",
+        "doubtful_provisions": "950000000.00",
+        "required_provisions": "1100000000.00",
+        "provision_gap": "150000000.00"
+      },
+      {
+        "entity_id": "BQ-D",
+        "total": "11300000000.00",
+        "classes": [
+          {
+            "loan_class": "performing",
+            "amount": "9200000000.00",
+            "share_pct": "81.4"
+          },
+          {
+            "loan_class": "overdue",
+            "amount": "1500000000.00",
+            "share_pct": "13.3"
+          },
+          {
+            "loan_class": "doubtful",
+            "amount": "600000000.00",
+            "share_pct": "5.3"
+          }
+        ],
+        "distressed_amount": "2100000000.00",
+        "distressed_pct": "18.6",
+        "doubtful_pct": "5.3",
+        "doubtful_provisions": "330000000.00",
+        "required_provisions": "300000000.00",
+        "provision_gap": "0"
+      }
+    ],
+    "repayment_risks": [
+      {
+        "entity_id": "BQ-A",
+        "expected_repayments": "800000000.00",
+        "lowest_liquidity": "2900000000.00",
+        "status": "tenable",
+        "lowest_if_unpaid": "2100000000.00",
+        "lowest_if_unpaid_date": "2027-01-29",
+        "status_if_unpaid": "tenable"
+      },
+      {
+        "entity_id": "BQ-B",
+        "expected_repayments": "0",
+        "lowest_liquidity": "21500000000.00",
+        "status": "tenable",
+        "lowest_if_unpaid": "21500000000.00",
+        "lowest_if_unpaid_date": "2027-01-22",
+        "status_if_unpaid": "tenable"
+      },
+      {
+        "entity_id": "BQ-C",
+        "expected_repayments": "600000000.00",
+        "lowest_liquidity": "-800000000.00",
+        "status": "breach",
+        "lowest_if_unpaid": "-1400000000.00",
+        "lowest_if_unpaid_date": "2027-01-21",
+        "status_if_unpaid": "breach"
+      },
+      {
+        "entity_id": "BQ-D",
+        "expected_repayments": "500000000.00",
+        "lowest_liquidity": "550000000.00",
+        "status": "warning",
+        "lowest_if_unpaid": "50000000.00",
+        "lowest_if_unpaid_date": "2027-01-26",
+        "status_if_unpaid": "breach"
+      }
+    ]
+  },
+  "norms": {
+    "as_of_date": "2027-01-04",
+    "regulation_version": "cemac-2026-12-30",
+    "rules": [
+      {
+        "code": "LIQUIDITY_RATIO",
+        "label": "Liquidité à un mois",
+        "authority": "COBAC",
+        "reference": "R-93/06, art. 5",
+        "bound": "min",
+        "threshold_pct": "100",
+        "evidence": "official",
+        "source_url": "https://www.beac.int/wp-content/uploads/2016/10/cbR-93_06.pdf"
+      },
+      {
+        "code": "RESERVE_REQUIREMENT",
+        "label": "Réserves obligatoires",
+        "authority": "BEAC",
+        "reference": "CPM du 14/12/2026",
+        "bound": "min",
+        "threshold_pct": "100",
+        "evidence": "official",
+        "source_url": "https://www.beac.int/wp-content/uploads/2018/11/Rapport-sur-La-Politique-Mon%C3%A9taire-de-la-BEAC_Sept-2026_vf_new2_Publiable.pdf"
+      },
+      {
+        "code": "SINGLE_EXPOSURE",
+        "label": "Plus gros client / fonds propres",
+        "authority": "COBAC",
+        "reference": "R-2020/01, art. 1",
+        "bound": "max",
+        "threshold_pct": "25",
+        "evidence": "secondary",
+        "source_url": "https://basereglementaire.com/article-1-cobac-r-2020-01/"
+      },
+      {
+        "code": "LARGE_EXPOSURES",
+        "label": "Grands risques / fonds propres",
+        "authority": "COBAC",
+        "reference": "R-2020/01, art. 1",
+        "bound": "max",
+        "threshold_pct": "800",
+        "evidence": "secondary",
+        "source_url": "https://droitmediasfinance.com/index.php/actualites/droit-bancaire/287-cemac-cobac-ce-qui-change-pour-la-division-des-risques-bancaires"
+      },
+      {
+        "code": "TRANSFORMATION",
+        "label": "Ressources / emplois longs",
+        "authority": "COBAC",
+        "reference": "R-93/07, art. 4",
+        "bound": "min",
+        "threshold_pct": "50",
+        "evidence": "official",
+        "source_url": "https://www.beac.int/wp-content/uploads/2016/10/cbR-93_07.pdf"
+      },
+      {
+        "code": "RISK_COVERAGE",
+        "label": "Fonds propres / risques",
+        "authority": "COBAC",
+        "reference": "rapport annuel 2024",
+        "bound": "min",
+        "threshold_pct": "10.5",
+        "evidence": "official",
+        "source_url": "https://www.beac.int/wp-content/uploads/2016/10/Rapport-annuel-de-la-COBAC-2024-PDF-14.8-Mo_compressed-1.pdf"
+      }
+    ],
+    "banks": [
+      {
+        "entity_id": "BQ-A",
+        "net_own_funds": "10000000000.00",
+        "results": [
+          {
+            "code": "LIQUIDITY_RATIO",
+            "value_pct": "126.7",
+            "status": "met",
+            "margin": "3600000000.00"
+          },
+          {
+            "code": "RESERVE_REQUIREMENT",
+            "value_pct": "102.8",
+            "status": "met",
+            "margin": "120000000.0000"
+          },
+          {
+            "code": "SINGLE_EXPOSURE",
+            "value_pct": "22.0",
+            "status": "near",
+            "margin": "300000000.00"
+          },
+          {
+            "code": "LARGE_EXPOSURES",
+            "value_pct": "50.0",
+            "status": "met",
+            "margin": "75000000000.00"
+          },
+          {
+            "code": "TRANSFORMATION",
+            "value_pct": "66.7",
+            "status": "met",
+            "margin": "1500000000.00"
+          },
+          {
+            "code": "RISK_COVERAGE",
+            "value_pct": "13.9",
+            "status": "met",
+            "margin": "2440000000.000"
+          }
+        ],
+        "liquidity_lines": [
+          {
+            "side": "resource",
+            "label": "Trésorerie disponible",
+            "amount": "10000000000.00",
+            "weight_pct": "100",
+            "weighted": "10000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Tirages BEAC possibles",
+            "amount": "5000000000.00",
+            "weight_pct": "100",
+            "weighted": "5000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Crédits dus sous un mois",
+            "amount": "2000000000.00",
+            "weight_pct": "75",
+            "weighted": "1500000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Comptes clients débiteurs",
+            "amount": "6000000000.00",
+            "weight_pct": "10",
+            "weighted": "600000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à vue",
+            "amount": "42000000000.00",
+            "weight_pct": "25",
+            "weighted": "10500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à terme, un mois",
+            "amount": "3000000000.00",
+            "weight_pct": "50",
+            "weighted": "1500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Épargne",
+            "amount": "14000000000.00",
+            "weight_pct": "10",
+            "weighted": "1400000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Engagements hors bilan",
+            "amount": "5000000000.00",
+            "weight_pct": "2",
+            "weighted": "100000000.00"
+          }
+        ],
+        "liquidity_resources": "17100000000.00",
+        "liquidity_needs": "13500000000.00",
+        "required_reserves": "4280000000.0000",
+        "held_reserves": "4400000000.00",
+        "sovereign_pct": "360.0"
+      },
+      {
+        "entity_id": "BQ-B",
+        "net_own_funds": "18000000000.00",
+        "results": [
+          {
+            "code": "LIQUIDITY_RATIO",
+            "value_pct": "157.5",
+            "status": "met",
+            "margin": "14560000000.00"
+          },
+          {
+            "code": "RESERVE_REQUIREMENT",
+            "value_pct": "104.7",
+            "status": "met",
+            "margin": "380000000.0000"
+          },
+          {
+            "code": "SINGLE_EXPOSURE",
+            "value_pct": "16.7",
+            "status": "met",
+            "margin": "1500000000.00"
+          },
+          {
+            "code": "LARGE_EXPOSURES",
+            "value_pct": "61.1",
+            "status": "met",
+            "margin": "133000000000.00"
+          },
+          {
+            "code": "TRANSFORMATION",
+            "value_pct": "77.8",
+            "status": "met",
+            "margin": "5000000000.00"
+          },
+          {
+            "code": "RISK_COVERAGE",
+            "value_pct": "14.1",
+            "status": "met",
+            "margin": "4560000000.000"
+          }
+        ],
+        "liquidity_lines": [
+          {
+            "side": "resource",
+            "label": "Trésorerie disponible",
+            "amount": "28000000000.00",
+            "weight_pct": "100",
+            "weighted": "28000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Tirages BEAC possibles",
+            "amount": "8000000000.00",
+            "weight_pct": "100",
+            "weighted": "8000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Crédits dus sous un mois",
+            "amount": "4000000000.00",
+            "weight_pct": "75",
+            "weighted": "3000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Comptes clients débiteurs",
+            "amount": "9000000000.00",
+            "weight_pct": "10",
+            "weighted": "900000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à vue",
+            "amount": "78000000000.00",
+            "weight_pct": "25",
+            "weighted": "19500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à terme, un mois",
+            "amount": "6000000000.00",
+            "weight_pct": "50",
+            "weighted": "3000000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Épargne",
+            "amount": "26000000000.00",
+            "weight_pct": "10",
+            "weighted": "2600000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Engagements hors bilan",
+            "amount": "12000000000.00",
+            "weight_pct": "2",
+            "weighted": "240000000.00"
+          }
+        ],
+        "liquidity_resources": "39900000000.00",
+        "liquidity_needs": "25340000000.00",
+        "required_reserves": "8120000000.0000",
+        "held_reserves": "8500000000.00",
+        "sovereign_pct": "405.6"
+      },
+      {
+        "entity_id": "BQ-C",
+        "net_own_funds": "4600000000.00",
+        "results": [
+          {
+            "code": "LIQUIDITY_RATIO",
+            "value_pct": "89.2",
+            "status": "breach",
+            "margin": "-960000000.00"
+          },
+          {
+            "code": "RESERVE_REQUIREMENT",
+            "value_pct": "90.9",
+            "status": "breach",
+            "margin": "-230000000.0000"
+          },
+          {
+            "code": "SINGLE_EXPOSURE",
+            "value_pct": "30.4",
+            "status": "breach",
+            "margin": "-250000000.00"
+          },
+          {
+            "code": "LARGE_EXPOSURES",
+            "value_pct": "45.7",
+            "status": "met",
+            "margin": "34700000000.00"
+          },
+          {
+            "code": "TRANSFORMATION",
+            "value_pct": "57.8",
+            "status": "near",
+            "margin": "350000000.00"
+          },
+          {
+            "code": "RISK_COVERAGE",
+            "value_pct": "11.0",
+            "status": "near",
+            "margin": "190000000.000"
+          }
+        ],
+        "liquidity_lines": [
+          {
+            "side": "resource",
+            "label": "Trésorerie disponible",
+            "amount": "6500000000.00",
+            "weight_pct": "100",
+            "weighted": "6500000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Tirages BEAC possibles",
+            "amount": "500000000.00",
+            "weight_pct": "100",
+            "weighted": "500000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Crédits dus sous un mois",
+            "amount": "800000000.00",
+            "weight_pct": "75",
+            "weighted": "600000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Comptes clients débiteurs",
+            "amount": "3000000000.00",
+            "weight_pct": "10",
+            "weighted": "300000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à vue",
+            "amount": "26000000000.00",
+            "weight_pct": "25",
+            "weighted": "6500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à terme, un mois",
+            "amount": "3000000000.00",
+            "weight_pct": "50",
+            "weighted": "1500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Épargne",
+            "amount": "8000000000.00",
+            "weight_pct": "10",
+            "weighted": "800000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Engagements hors bilan",
+            "amount": "3000000000.00",
+            "weight_pct": "2",
+            "weighted": "60000000.00"
+          }
+        ],
+        "liquidity_resources": "7900000000.00",
+        "liquidity_needs": "8860000000.00",
+        "required_reserves": "2530000000.0000",
+        "held_reserves": "2300000000.00",
+        "sovereign_pct": "565.2"
+      },
+      {
+        "entity_id": "BQ-D",
+        "net_own_funds": "3200000000.00",
+        "results": [
+          {
+            "code": "LIQUIDITY_RATIO",
+            "value_pct": "110.1",
+            "status": "near",
+            "margin": "495000000.00"
+          },
+          {
+            "code": "RESERVE_REQUIREMENT",
+            "value_pct": "100.5",
+            "status": "met",
+            "margin": "7500000.0000"
+          },
+          {
+            "code": "SINGLE_EXPOSURE",
+            "value_pct": "21.9",
+            "status": "near",
+            "margin": "100000000.00"
+          },
+          {
+            "code": "LARGE_EXPOSURES",
+            "value_pct": "34.4",
+            "status": "met",
+            "margin": "24500000000.00"
+          },
+          {
+            "code": "TRANSFORMATION",
+            "value_pct": "73.1",
+            "status": "met",
+            "margin": "600000000.00"
+          },
+          {
+            "code": "RISK_COVERAGE",
+            "value_pct": "12.8",
+            "status": "met",
+            "margin": "575000000.000"
+          }
+        ],
+        "liquidity_lines": [
+          {
+            "side": "resource",
+            "label": "Trésorerie disponible",
+            "amount": "4000000000.00",
+            "weight_pct": "100",
+            "weighted": "4000000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Tirages BEAC possibles",
+            "amount": "800000000.00",
+            "weight_pct": "100",
+            "weighted": "800000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Crédits dus sous un mois",
+            "amount": "600000000.00",
+            "weight_pct": "75",
+            "weighted": "450000000.00"
+          },
+          {
+            "side": "resource",
+            "label": "Comptes clients débiteurs",
+            "amount": "1500000000.00",
+            "weight_pct": "10",
+            "weighted": "150000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à vue",
+            "amount": "15500000000.00",
+            "weight_pct": "25",
+            "weighted": "3875000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Dépôts à terme, un mois",
+            "amount": "1000000000.00",
+            "weight_pct": "50",
+            "weighted": "500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Épargne",
+            "amount": "5000000000.00",
+            "weight_pct": "10",
+            "weighted": "500000000.00"
+          },
+          {
+            "side": "need",
+            "label": "Engagements hors bilan",
+            "amount": "1500000000.00",
+            "weight_pct": "2",
+            "weighted": "30000000.00"
+          }
+        ],
+        "liquidity_resources": "5400000000.00",
+        "liquidity_needs": "4905000000.00",
+        "required_reserves": "1512500000.0000",
+        "held_reserves": "1520000000.00",
+        "sovereign_pct": "437.5"
+      }
+    ],
+    "open_points": [
+      {
+        "topic": "Prêts aux États et limite de 25 %",
+        "text": "Les textes lus ne disent pas comment un État compte dans cette limite. La page Contreparties montre leur part des fonds propres, sans verdict."
+      },
+      {
+        "topic": "Pondération des États",
+        "text": "Dernière circulaire trouvée, octobre 2024 : de 80 à 100 % selon l'État, puis 0 % pour le Cameroun en 2025. Rien trouvé pour 2026."
+      },
+      {
+        "topic": "Division des risques",
+        "text": "Seuils de 25 %, 10 % et 800 % repris de sites juridiques et de rapports : le texte officiel n'a pas pu être ouvert. Montants comptés sans pondération, par prudence."
+      },
+      {
+        "topic": "Assiette des réserves obligatoires",
+        "text": "L'épargne est comptée avec les dépôts à vue : à vérifier avec l'instruction BEAC."
+      },
+      {
+        "topic": "Crédits immobiliers",
+        "text": "Ils deviennent douteux après 180 jours, et non 90. Le jeu fictif n'en contient pas."
+      }
+    ]
+  }
+}

@@ -76,10 +76,1011 @@
           }
         }
       }
+    },
+    "/api/v1/treasury/situation": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Position publiée, catalogue, contraintes et projection sans placement",
+        "description": "Sans `as_of_date`, le dernier arrêté publié est utilisé.",
+        "operationId": "get_treasury_situation_api_v1_treasury_situation_get",
+        "parameters": [
+          {
+            "name": "entity_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Entity Id"
+            }
+          },
+          {
+            "name": "as_of_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "As Of Date"
+            }
+          },
+          {
+            "name": "horizon_days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 3650,
+              "exclusiveMinimum": 0,
+              "default": 30,
+              "title": "Horizon Days"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TreasurySituation"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position publiée"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/treasury/group": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Vision groupe : chaque entité jugée seule, puis le total",
+        "operationId": "get_group_view_api_v1_treasury_group_get",
+        "parameters": [
+          {
+            "name": "as_of_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "As Of Date"
+            }
+          },
+          {
+            "name": "horizon_days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 3650,
+              "exclusiveMinimum": 0,
+              "default": 30,
+              "title": "Horizon Days"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GroupView"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position publiée"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/treasury/flows": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Flux attendus par jour et par nature, et échéances contractuelles",
+        "description": "Sans `entity_id` : tout le groupe.",
+        "operationId": "get_flow_report_api_v1_treasury_flows_get",
+        "parameters": [
+          {
+            "name": "entity_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Entity Id"
+            }
+          },
+          {
+            "name": "as_of_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "As Of Date"
+            }
+          },
+          {
+            "name": "horizon_days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 3650,
+              "exclusiveMinimum": 0,
+              "default": 30,
+              "title": "Horizon Days"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FlowReport"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position publiée"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/risk/exposures": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Engagements par contrepartie, limites et qualité des créances",
+        "operationId": "get_risk_view_api_v1_risk_exposures_get",
+        "parameters": [
+          {
+            "name": "as_of_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "As Of Date"
+            }
+          },
+          {
+            "name": "horizon_days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 3650,
+              "exclusiveMinimum": 0,
+              "default": 30,
+              "title": "Horizon Days"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RiskView"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position publiée"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/risk/norms": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Normes COBAC et BEAC, banque par banque",
+        "operationId": "get_norms_view_api_v1_risk_norms_get",
+        "parameters": [
+          {
+            "name": "as_of_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "As Of Date"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NormsView"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position ou aucun bilan publié"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/market/overview": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Marché CEMAC : courbes, adjudications et secondaire (données publiques réelles)",
+        "operationId": "get_market_view_api_v1_market_overview_get",
+        "parameters": [
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MarketView"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/scenarios/simulate": {
+      "post": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Simulation déterministe d'un scénario de placement",
+        "description": "Sans `expected_flows`, la simulation utilise les flux publiés à la date d'arrêté.\n`entity_id` désigne la banque qui place ; il est obligatoire dès que le groupe en compte\nplusieurs.\n\nUn placement supérieur au montant mobilisable est bloqué : le résultat l'explique, mais\naucune fiche de décision n'est produite.",
+        "operationId": "simulate_api_v1_scenarios_simulate_post",
+        "parameters": [
+          {
+            "name": "entity_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Entity Id"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ScenarioInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScenarioResult"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucune position publiée à cette date"
+          },
+          "503": {
+            "description": "Base de données indisponible"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/decisions/{scenario_id}/brief": {
+      "get": {
+        "tags": [
+          "v1"
+        ],
+        "summary": "Fiche de décision de la dernière simulation d'un scénario",
+        "operationId": "get_decision_brief_api_v1_decisions__scenario_id__brief_get",
+        "parameters": [
+          {
+            "name": "scenario_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Scenario Id"
+            }
+          },
+          {
+            "name": "x-sentinel-role",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Sentinel-Role"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DecisionBrief"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Scénario non simulé"
+          },
+          "409": {
+            "description": "Placement bloqué : pas de fiche"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
     "schemas": {
+      "AuctionResult": {
+        "properties": {
+          "auction": {
+            "$ref": "#/components/schemas/MarketAuction"
+          },
+          "bid_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bid Pct"
+          },
+          "awarded_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Awarded Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "auction",
+          "bid_pct",
+          "awarded_pct"
+        ],
+        "title": "AuctionResult"
+      },
+      "BankExposure": {
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "own_funds_pct": {
+            "type": "string",
+            "title": "Own Funds Pct"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "met",
+              "near",
+              "breach",
+              "no_limit",
+              "to_confirm"
+            ],
+            "title": "Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity_id",
+          "amount",
+          "own_funds_pct",
+          "status"
+        ],
+        "title": "BankExposure"
+      },
+      "BankNorms": {
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "net_own_funds": {
+            "type": "string",
+            "title": "Net Own Funds"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/NormResult"
+            },
+            "type": "array",
+            "title": "Results"
+          },
+          "liquidity_lines": {
+            "items": {
+              "$ref": "#/components/schemas/LiquidityLine"
+            },
+            "type": "array",
+            "title": "Liquidity Lines"
+          },
+          "liquidity_resources": {
+            "type": "string",
+            "title": "Liquidity Resources"
+          },
+          "liquidity_needs": {
+            "type": "string",
+            "title": "Liquidity Needs"
+          },
+          "required_reserves": {
+            "type": "string",
+            "title": "Required Reserves"
+          },
+          "held_reserves": {
+            "type": "string",
+            "title": "Held Reserves"
+          },
+          "sovereign_pct": {
+            "type": "string",
+            "title": "Sovereign Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity_id",
+          "net_own_funds",
+          "results",
+          "liquidity_lines",
+          "liquidity_resources",
+          "liquidity_needs",
+          "required_reserves",
+          "held_reserves",
+          "sovereign_pct"
+        ],
+        "title": "BankNorms"
+      },
+      "CashPosition": {
+        "properties": {
+          "is_synthetic": {
+            "type": "boolean",
+            "title": "Is Synthetic"
+          },
+          "position_id": {
+            "type": "string",
+            "title": "Position Id"
+          },
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "currency": {
+            "type": "string",
+            "const": "XAF",
+            "title": "Currency"
+          },
+          "available_liquidity": {
+            "type": "string",
+            "title": "Available Liquidity"
+          },
+          "mobilizable_liquidity": {
+            "type": "string",
+            "title": "Mobilizable Liquidity"
+          },
+          "source_dataset": {
+            "type": "string",
+            "title": "Source Dataset"
+          }
+        },
+        "type": "object",
+        "required": [
+          "is_synthetic",
+          "position_id",
+          "entity_id",
+          "as_of_date",
+          "currency",
+          "available_liquidity",
+          "mobilizable_liquidity",
+          "source_dataset"
+        ],
+        "title": "CashPosition"
+      },
+      "CategoryTotal": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "inflow",
+              "outflow"
+            ],
+            "title": "Direction"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "share_pct": {
+            "type": "string",
+            "title": "Share Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "category",
+          "direction",
+          "amount",
+          "share_pct"
+        ],
+        "title": "CategoryTotal"
+      },
+      "ClassTotal": {
+        "properties": {
+          "loan_class": {
+            "type": "string",
+            "enum": [
+              "performing",
+              "overdue",
+              "doubtful"
+            ],
+            "title": "Loan Class"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "share_pct": {
+            "type": "string",
+            "title": "Share Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loan_class",
+          "amount",
+          "share_pct"
+        ],
+        "title": "ClassTotal"
+      },
+      "ComparedOption": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "total_invested": {
+            "type": "string",
+            "title": "Total Invested"
+          },
+          "net_interest": {
+            "type": "string",
+            "title": "Net Interest"
+          },
+          "net_yield_pct": {
+            "type": "string",
+            "title": "Net Yield Pct"
+          },
+          "lowest_liquidity": {
+            "type": "string",
+            "title": "Lowest Liquidity"
+          },
+          "lowest_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Lowest Date"
+          },
+          "residual_liquidity_end_of_horizon": {
+            "type": "string",
+            "title": "Residual Liquidity End Of Horizon"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "tenable",
+              "warning",
+              "breach"
+            ],
+            "title": "Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "total_invested",
+          "net_interest",
+          "net_yield_pct",
+          "lowest_liquidity",
+          "lowest_date",
+          "residual_liquidity_end_of_horizon",
+          "status"
+        ],
+        "title": "ComparedOption"
+      },
+      "ConstraintBreach": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Code"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "info",
+              "warning",
+              "breach"
+            ],
+            "title": "Severity"
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Message"
+          },
+          "metric_value": {
+            "type": "string",
+            "title": "Metric Value"
+          },
+          "threshold_value": {
+            "type": "string",
+            "title": "Threshold Value"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code",
+          "severity",
+          "message",
+          "metric_value",
+          "threshold_value"
+        ],
+        "title": "ConstraintBreach",
+        "description": "Alerte ou dépassement détecté par rapport aux contraintes configurées."
+      },
+      "ConstraintSet": {
+        "properties": {
+          "version": {
+            "type": "string",
+            "title": "Version"
+          },
+          "liquidity_floor": {
+            "type": "string",
+            "title": "Liquidity Floor"
+          },
+          "warning_ratio": {
+            "type": "string",
+            "title": "Warning Ratio"
+          }
+        },
+        "type": "object",
+        "required": [
+          "version",
+          "liquidity_floor",
+          "warning_ratio"
+        ],
+        "title": "ConstraintSet",
+        "description": "Paramètres associés à une valeur de `constraints_version`."
+      },
       "ContractsMetaResponse": {
         "properties": {
           "contracts_version": {
@@ -112,6 +1113,644 @@
         ],
         "title": "ContractsMetaResponse",
         "description": "Métadonnées des contrats actifs exposées par /api/v1/contracts/meta."
+      },
+      "Counterparty": {
+        "properties": {
+          "is_synthetic": {
+            "type": "boolean",
+            "title": "Is Synthetic"
+          },
+          "counterparty_id": {
+            "type": "string",
+            "title": "Counterparty Id"
+          },
+          "counterparty_name": {
+            "type": "string",
+            "title": "Counterparty Name"
+          },
+          "counterparty_type": {
+            "type": "string",
+            "enum": [
+              "sovereign",
+              "bank",
+              "corporate",
+              "retail"
+            ],
+            "title": "Counterparty Type"
+          },
+          "country": {
+            "type": "string",
+            "title": "Country"
+          }
+        },
+        "type": "object",
+        "required": [
+          "is_synthetic",
+          "counterparty_id",
+          "counterparty_name",
+          "counterparty_type",
+          "country"
+        ],
+        "title": "Counterparty"
+      },
+      "CounterpartyExposure": {
+        "properties": {
+          "counterparty": {
+            "$ref": "#/components/schemas/Counterparty"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "share_pct": {
+            "type": "string",
+            "title": "Share Pct"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "met",
+              "near",
+              "breach",
+              "no_limit",
+              "to_confirm"
+            ],
+            "title": "Status"
+          },
+          "worst_entity_id": {
+            "type": "string",
+            "title": "Worst Entity Id"
+          },
+          "worst_own_funds_pct": {
+            "type": "string",
+            "title": "Worst Own Funds Pct"
+          },
+          "excess": {
+            "type": "string",
+            "title": "Excess"
+          },
+          "by_entity": {
+            "items": {
+              "$ref": "#/components/schemas/BankExposure"
+            },
+            "type": "array",
+            "title": "By Entity"
+          }
+        },
+        "type": "object",
+        "required": [
+          "counterparty",
+          "amount",
+          "share_pct",
+          "status",
+          "worst_entity_id",
+          "worst_own_funds_pct",
+          "excess",
+          "by_entity"
+        ],
+        "title": "CounterpartyExposure"
+      },
+      "DailyFlows": {
+        "properties": {
+          "flow_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Flow Date"
+          },
+          "inflows": {
+            "type": "string",
+            "title": "Inflows"
+          },
+          "outflows": {
+            "type": "string",
+            "title": "Outflows"
+          }
+        },
+        "type": "object",
+        "required": [
+          "flow_date",
+          "inflows",
+          "outflows"
+        ],
+        "title": "DailyFlows"
+      },
+      "DecisionBrief": {
+        "properties": {
+          "brief_id": {
+            "type": "string",
+            "title": "Brief Id"
+          },
+          "scenario_id": {
+            "type": "string",
+            "title": "Scenario Id"
+          },
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Generated At"
+          },
+          "calculation_version": {
+            "type": "string",
+            "title": "Calculation Version"
+          },
+          "constraints_version": {
+            "type": "string",
+            "title": "Constraints Version"
+          },
+          "opening_situation": {
+            "$ref": "#/components/schemas/OpeningSituation"
+          },
+          "data_sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Data Sources"
+          },
+          "assumptions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Assumptions"
+          },
+          "compared_options": {
+            "items": {
+              "$ref": "#/components/schemas/ComparedOption"
+            },
+            "type": "array",
+            "title": "Compared Options"
+          },
+          "impacts": {
+            "$ref": "#/components/schemas/DecisionImpacts"
+          },
+          "stress_test": {
+            "$ref": "#/components/schemas/StressReport"
+          },
+          "constraint_breaches": {
+            "items": {
+              "$ref": "#/components/schemas/ConstraintBreach"
+            },
+            "type": "array",
+            "title": "Constraint Breaches"
+          },
+          "limits": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limits"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "draft",
+              "submitted",
+              "approved",
+              "rejected"
+            ],
+            "title": "Status",
+            "default": "draft"
+          },
+          "validator_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Validator Id"
+          },
+          "validated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Validated At"
+          },
+          "validator_comment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Validator Comment"
+          }
+        },
+        "type": "object",
+        "required": [
+          "brief_id",
+          "scenario_id",
+          "entity_id",
+          "as_of_date",
+          "generated_at",
+          "calculation_version",
+          "constraints_version",
+          "opening_situation",
+          "data_sources",
+          "assumptions",
+          "compared_options",
+          "impacts",
+          "stress_test",
+          "constraint_breaches",
+          "limits"
+        ],
+        "title": "DecisionBrief"
+      },
+      "DecisionImpacts": {
+        "properties": {
+          "net_interest": {
+            "type": "string",
+            "title": "Net Interest"
+          },
+          "lowest_liquidity_delta": {
+            "type": "string",
+            "title": "Lowest Liquidity Delta"
+          },
+          "residual_liquidity_delta": {
+            "type": "string",
+            "title": "Residual Liquidity Delta"
+          }
+        },
+        "type": "object",
+        "required": [
+          "net_interest",
+          "lowest_liquidity_delta",
+          "residual_liquidity_delta"
+        ],
+        "title": "DecisionImpacts",
+        "description": "Écart entre l'option proposée et « Sans placement »."
+      },
+      "EntitySummary": {
+        "properties": {
+          "entity": {
+            "$ref": "#/components/schemas/GroupEntity"
+          },
+          "available_liquidity": {
+            "type": "string",
+            "title": "Available Liquidity"
+          },
+          "mobilizable_liquidity": {
+            "type": "string",
+            "title": "Mobilizable Liquidity"
+          },
+          "total_inflows": {
+            "type": "string",
+            "title": "Total Inflows"
+          },
+          "total_outflows": {
+            "type": "string",
+            "title": "Total Outflows"
+          },
+          "lowest_liquidity": {
+            "type": "string",
+            "title": "Lowest Liquidity"
+          },
+          "lowest_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Lowest Date"
+          },
+          "end_liquidity": {
+            "type": "string",
+            "title": "End Liquidity"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "tenable",
+              "warning",
+              "breach"
+            ],
+            "title": "Status"
+          },
+          "message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Message"
+          },
+          "margin_to_floor": {
+            "type": "string",
+            "title": "Margin To Floor"
+          },
+          "first_day_below_floor": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Day Below Floor"
+          },
+          "stress_test": {
+            "$ref": "#/components/schemas/StressReport"
+          },
+          "projection": {
+            "items": {
+              "$ref": "#/components/schemas/LiquidityDay"
+            },
+            "type": "array",
+            "title": "Projection"
+          },
+          "source_dataset": {
+            "type": "string",
+            "title": "Source Dataset"
+          },
+          "contractual_flow_count": {
+            "type": "integer",
+            "title": "Contractual Flow Count"
+          },
+          "estimated_flow_count": {
+            "type": "integer",
+            "title": "Estimated Flow Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity",
+          "available_liquidity",
+          "mobilizable_liquidity",
+          "total_inflows",
+          "total_outflows",
+          "lowest_liquidity",
+          "lowest_date",
+          "end_liquidity",
+          "status",
+          "message",
+          "margin_to_floor",
+          "first_day_below_floor",
+          "stress_test",
+          "projection",
+          "source_dataset",
+          "contractual_flow_count",
+          "estimated_flow_count"
+        ],
+        "title": "EntitySummary"
+      },
+      "ExpectedFlowItem": {
+        "properties": {
+          "flow_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Flow Date"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "inflow",
+              "outflow"
+            ],
+            "title": "Direction"
+          },
+          "amount": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Amount",
+            "description": "Montant en FCFA"
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Category"
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "contractual",
+              "behavioral"
+            ],
+            "title": "Certainty",
+            "default": "behavioral"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "flow_date",
+          "direction",
+          "amount",
+          "category"
+        ],
+        "title": "ExpectedFlowItem",
+        "description": "Flux net ou unitaire attendu sur l'horizon de prévision."
+      },
+      "FlowReport": {
+        "properties": {
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days"
+          },
+          "total_inflows": {
+            "type": "string",
+            "title": "Total Inflows"
+          },
+          "total_outflows": {
+            "type": "string",
+            "title": "Total Outflows"
+          },
+          "daily": {
+            "items": {
+              "$ref": "#/components/schemas/DailyFlows"
+            },
+            "type": "array",
+            "title": "Daily"
+          },
+          "categories": {
+            "items": {
+              "$ref": "#/components/schemas/CategoryTotal"
+            },
+            "type": "array",
+            "title": "Categories"
+          },
+          "maturities": {
+            "items": {
+              "$ref": "#/components/schemas/Maturity"
+            },
+            "type": "array",
+            "title": "Maturities"
+          },
+          "outflow_concentration_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Outflow Concentration Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of_date",
+          "horizon_days",
+          "total_inflows",
+          "total_outflows",
+          "daily",
+          "categories",
+          "maturities",
+          "outflow_concentration_pct"
+        ],
+        "title": "FlowReport"
+      },
+      "GroupEntity": {
+        "properties": {
+          "is_synthetic": {
+            "type": "boolean",
+            "title": "Is Synthetic"
+          },
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "entity_name": {
+            "type": "string",
+            "title": "Entity Name"
+          },
+          "country": {
+            "type": "string",
+            "title": "Country"
+          }
+        },
+        "type": "object",
+        "required": [
+          "is_synthetic",
+          "entity_id",
+          "entity_name",
+          "country"
+        ],
+        "title": "GroupEntity",
+        "description": "Banque ou filiale du groupe."
+      },
+      "GroupView": {
+        "properties": {
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days"
+          },
+          "constraint_set": {
+            "$ref": "#/components/schemas/ConstraintSet"
+          },
+          "available_liquidity": {
+            "type": "string",
+            "title": "Available Liquidity"
+          },
+          "mobilizable_liquidity": {
+            "type": "string",
+            "title": "Mobilizable Liquidity"
+          },
+          "total_inflows": {
+            "type": "string",
+            "title": "Total Inflows"
+          },
+          "total_outflows": {
+            "type": "string",
+            "title": "Total Outflows"
+          },
+          "lowest_liquidity": {
+            "type": "string",
+            "title": "Lowest Liquidity"
+          },
+          "lowest_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Lowest Date"
+          },
+          "end_liquidity": {
+            "type": "string",
+            "title": "End Liquidity"
+          },
+          "total_shortfall": {
+            "type": "string",
+            "title": "Total Shortfall"
+          },
+          "entities": {
+            "items": {
+              "$ref": "#/components/schemas/EntitySummary"
+            },
+            "type": "array",
+            "title": "Entities"
+          },
+          "missing_entities": {
+            "items": {
+              "$ref": "#/components/schemas/GroupEntity"
+            },
+            "type": "array",
+            "title": "Missing Entities"
+          },
+          "projection": {
+            "items": {
+              "$ref": "#/components/schemas/LiquidityDay"
+            },
+            "type": "array",
+            "title": "Projection"
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of_date",
+          "horizon_days",
+          "constraint_set",
+          "available_liquidity",
+          "mobilizable_liquidity",
+          "total_inflows",
+          "total_outflows",
+          "lowest_liquidity",
+          "lowest_date",
+          "end_liquidity",
+          "total_shortfall",
+          "entities",
+          "missing_entities",
+          "projection"
+        ],
+        "title": "GroupView"
       },
       "HTTPValidationError": {
         "properties": {
@@ -166,6 +1805,1252 @@
         "title": "HealthResponse",
         "description": "Réponse de santé du service backend."
       },
+      "HorizonLiquidityPoint": {
+        "properties": {
+          "horizon_day": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Horizon Day"
+          },
+          "projected_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Projected Date"
+          },
+          "baseline_liquidity": {
+            "type": "string",
+            "title": "Baseline Liquidity",
+            "description": "Liquidité projetée sans placement (FCFA)"
+          },
+          "post_investment_liquidity": {
+            "type": "string",
+            "title": "Post Investment Liquidity",
+            "description": "Liquidité résiduelle après placement (FCFA)"
+          },
+          "cumulative_needs": {
+            "type": "string",
+            "title": "Cumulative Needs",
+            "description": "Besoins cumulés estimés (FCFA)"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "horizon_day",
+          "projected_date",
+          "baseline_liquidity",
+          "post_investment_liquidity",
+          "cumulative_needs"
+        ],
+        "title": "HorizonLiquidityPoint",
+        "description": "Point journalier ou d'échéance de la projection de liquidité."
+      },
+      "Instrument": {
+        "properties": {
+          "is_synthetic": {
+            "type": "boolean",
+            "title": "Is Synthetic"
+          },
+          "instrument_id": {
+            "type": "string",
+            "title": "Instrument Id"
+          },
+          "instrument_type": {
+            "type": "string",
+            "enum": [
+              "BTA",
+              "OTA"
+            ],
+            "title": "Instrument Type"
+          },
+          "issuer_country": {
+            "type": "string",
+            "title": "Issuer Country"
+          },
+          "nominal_unit": {
+            "type": "string",
+            "title": "Nominal Unit"
+          },
+          "tenor_days": {
+            "type": "integer",
+            "title": "Tenor Days"
+          },
+          "rate_pct": {
+            "type": "string",
+            "title": "Rate Pct"
+          },
+          "price_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Pct"
+          },
+          "issue_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Issue Date"
+          },
+          "maturity_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Maturity Date"
+          },
+          "day_count_convention": {
+            "type": "string",
+            "title": "Day Count Convention"
+          },
+          "fee_bps": {
+            "type": "string",
+            "title": "Fee Bps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "is_synthetic",
+          "instrument_id",
+          "instrument_type",
+          "issuer_country",
+          "nominal_unit",
+          "tenor_days",
+          "rate_pct",
+          "price_pct",
+          "issue_date",
+          "maturity_date",
+          "day_count_convention",
+          "fee_bps"
+        ],
+        "title": "Instrument"
+      },
+      "InvestmentMetrics": {
+        "properties": {
+          "total_invested": {
+            "type": "string",
+            "title": "Total Invested"
+          },
+          "weighted_gross_yield_pct": {
+            "type": "string",
+            "title": "Weighted Gross Yield Pct"
+          },
+          "weighted_net_yield_pct": {
+            "type": "string",
+            "title": "Weighted Net Yield Pct"
+          },
+          "total_fees": {
+            "type": "string",
+            "title": "Total Fees"
+          },
+          "residual_liquidity_end_of_horizon": {
+            "type": "string",
+            "title": "Residual Liquidity End Of Horizon"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "total_invested",
+          "weighted_gross_yield_pct",
+          "weighted_net_yield_pct",
+          "total_fees",
+          "residual_liquidity_end_of_horizon"
+        ],
+        "title": "InvestmentMetrics",
+        "description": "Indicateurs synthétiques d'un scénario de placement."
+      },
+      "LiquidityDay": {
+        "properties": {
+          "horizon_day": {
+            "type": "integer",
+            "title": "Horizon Day"
+          },
+          "projected_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Projected Date"
+          },
+          "liquidity": {
+            "type": "string",
+            "title": "Liquidity"
+          }
+        },
+        "type": "object",
+        "required": [
+          "horizon_day",
+          "projected_date",
+          "liquidity"
+        ],
+        "title": "LiquidityDay"
+      },
+      "LiquidityLine": {
+        "properties": {
+          "side": {
+            "type": "string",
+            "enum": [
+              "resource",
+              "need"
+            ],
+            "title": "Side"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "weight_pct": {
+            "type": "string",
+            "title": "Weight Pct"
+          },
+          "weighted": {
+            "type": "string",
+            "title": "Weighted"
+          }
+        },
+        "type": "object",
+        "required": [
+          "side",
+          "label",
+          "amount",
+          "weight_pct",
+          "weighted"
+        ],
+        "title": "LiquidityLine"
+      },
+      "LoanBook": {
+        "properties": {
+          "entity_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entity Id"
+          },
+          "total": {
+            "type": "string",
+            "title": "Total"
+          },
+          "classes": {
+            "items": {
+              "$ref": "#/components/schemas/ClassTotal"
+            },
+            "type": "array",
+            "title": "Classes"
+          },
+          "distressed_amount": {
+            "type": "string",
+            "title": "Distressed Amount"
+          },
+          "distressed_pct": {
+            "type": "string",
+            "title": "Distressed Pct"
+          },
+          "doubtful_pct": {
+            "type": "string",
+            "title": "Doubtful Pct"
+          },
+          "doubtful_provisions": {
+            "type": "string",
+            "title": "Doubtful Provisions"
+          },
+          "required_provisions": {
+            "type": "string",
+            "title": "Required Provisions"
+          },
+          "provision_gap": {
+            "type": "string",
+            "title": "Provision Gap"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity_id",
+          "total",
+          "classes",
+          "distressed_amount",
+          "distressed_pct",
+          "doubtful_pct",
+          "doubtful_provisions",
+          "required_provisions",
+          "provision_gap"
+        ],
+        "title": "LoanBook"
+      },
+      "MarketAuction": {
+        "properties": {
+          "source_name": {
+            "type": "string",
+            "title": "Source Name"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "retrieved_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Retrieved On"
+          },
+          "is_synthetic": {
+            "type": "boolean",
+            "const": false,
+            "title": "Is Synthetic"
+          },
+          "auction_id": {
+            "type": "string",
+            "title": "Auction Id"
+          },
+          "country": {
+            "type": "string",
+            "title": "Country"
+          },
+          "auction_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Auction Date"
+          },
+          "instrument_type": {
+            "type": "string",
+            "enum": [
+              "BTA",
+              "OTA"
+            ],
+            "title": "Instrument Type"
+          },
+          "tenor_label": {
+            "type": "string",
+            "title": "Tenor Label"
+          },
+          "amount_sought": {
+            "type": "string",
+            "title": "Amount Sought"
+          },
+          "amount_bid": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amount Bid"
+          },
+          "amount_awarded": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amount Awarded"
+          },
+          "avg_rate_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Avg Rate Pct"
+          },
+          "avg_yield_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Avg Yield Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_name",
+          "source_url",
+          "retrieved_on",
+          "is_synthetic",
+          "auction_id",
+          "country",
+          "auction_date",
+          "instrument_type",
+          "tenor_label",
+          "amount_sought",
+          "amount_bid",
+          "amount_awarded",
+          "avg_rate_pct",
+          "avg_yield_pct"
+        ],
+        "title": "MarketAuction"
+      },
+      "MarketObservation": {
+        "properties": {
+          "source_name": {
+            "type": "string",
+            "title": "Source Name"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "retrieved_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Retrieved On"
+          },
+          "is_synthetic": {
+            "type": "boolean",
+            "const": false,
+            "title": "Is Synthetic"
+          },
+          "series": {
+            "type": "string",
+            "enum": [
+              "yield_curve",
+              "money_rate",
+              "primary_rate",
+              "primary_coverage",
+              "outstanding",
+              "holder_share",
+              "secondary_volume"
+            ],
+            "title": "Series"
+          },
+          "country": {
+            "type": "string",
+            "title": "Country"
+          },
+          "item": {
+            "type": "string",
+            "title": "Item"
+          },
+          "rank": {
+            "type": "integer",
+            "title": "Rank"
+          },
+          "tenor_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tenor Days"
+          },
+          "period_end": {
+            "type": "string",
+            "format": "date",
+            "title": "Period End"
+          },
+          "value": {
+            "type": "string",
+            "title": "Value"
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "pct",
+              "md_fcfa"
+            ],
+            "title": "Unit"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_name",
+          "source_url",
+          "retrieved_on",
+          "is_synthetic",
+          "series",
+          "country",
+          "item",
+          "rank",
+          "tenor_days",
+          "period_end",
+          "value",
+          "unit"
+        ],
+        "title": "MarketObservation"
+      },
+      "MarketView": {
+        "properties": {
+          "curves": {
+            "items": {
+              "$ref": "#/components/schemas/YieldCurve"
+            },
+            "type": "array",
+            "title": "Curves"
+          },
+          "money_rates": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Money Rates"
+          },
+          "auctions": {
+            "items": {
+              "$ref": "#/components/schemas/AuctionResult"
+            },
+            "type": "array",
+            "title": "Auctions"
+          },
+          "primary_rates": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Primary Rates"
+          },
+          "primary_coverage": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Primary Coverage"
+          },
+          "outstanding": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Outstanding"
+          },
+          "holder_shares": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Holder Shares"
+          },
+          "secondary_volumes": {
+            "items": {
+              "$ref": "#/components/schemas/SecondaryVolume"
+            },
+            "type": "array",
+            "title": "Secondary Volumes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "curves",
+          "money_rates",
+          "auctions",
+          "primary_rates",
+          "primary_coverage",
+          "outstanding",
+          "holder_shares",
+          "secondary_volumes"
+        ],
+        "title": "MarketView"
+      },
+      "Maturity": {
+        "properties": {
+          "flow_id": {
+            "type": "string",
+            "title": "Flow Id"
+          },
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "flow_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Flow Date"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "inflow",
+              "outflow"
+            ],
+            "title": "Direction"
+          },
+          "amount": {
+            "type": "string",
+            "title": "Amount"
+          },
+          "category": {
+            "type": "string",
+            "title": "Category"
+          }
+        },
+        "type": "object",
+        "required": [
+          "flow_id",
+          "entity_id",
+          "flow_date",
+          "direction",
+          "amount",
+          "category"
+        ],
+        "title": "Maturity",
+        "description": "Flux contractuel : date et montant connus."
+      },
+      "NormResult": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "LIQUIDITY_RATIO",
+              "RESERVE_REQUIREMENT",
+              "SINGLE_EXPOSURE",
+              "LARGE_EXPOSURES",
+              "TRANSFORMATION",
+              "RISK_COVERAGE"
+            ],
+            "title": "Code"
+          },
+          "value_pct": {
+            "type": "string",
+            "title": "Value Pct"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "met",
+              "near",
+              "breach"
+            ],
+            "title": "Status"
+          },
+          "margin": {
+            "type": "string",
+            "title": "Margin"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "value_pct",
+          "status",
+          "margin"
+        ],
+        "title": "NormResult"
+      },
+      "NormsView": {
+        "properties": {
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "regulation_version": {
+            "type": "string",
+            "title": "Regulation Version"
+          },
+          "rules": {
+            "items": {
+              "$ref": "#/components/schemas/Rule"
+            },
+            "type": "array",
+            "title": "Rules"
+          },
+          "banks": {
+            "items": {
+              "$ref": "#/components/schemas/BankNorms"
+            },
+            "type": "array",
+            "title": "Banks"
+          },
+          "open_points": {
+            "items": {
+              "$ref": "#/components/schemas/OpenPoint"
+            },
+            "type": "array",
+            "title": "Open Points"
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of_date",
+          "regulation_version",
+          "rules",
+          "banks",
+          "open_points"
+        ],
+        "title": "NormsView"
+      },
+      "OpenPoint": {
+        "properties": {
+          "topic": {
+            "type": "string",
+            "title": "Topic"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "topic",
+          "text"
+        ],
+        "title": "OpenPoint",
+        "description": "Point que les sources consultées ne tranchent pas : à confirmer, jamais supposé réglé."
+      },
+      "OpeningSituation": {
+        "properties": {
+          "available_liquidity": {
+            "type": "string",
+            "title": "Available Liquidity"
+          },
+          "mobilizable_liquidity": {
+            "type": "string",
+            "title": "Mobilizable Liquidity"
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days"
+          },
+          "total_inflows": {
+            "type": "string",
+            "title": "Total Inflows"
+          },
+          "total_outflows": {
+            "type": "string",
+            "title": "Total Outflows"
+          }
+        },
+        "type": "object",
+        "required": [
+          "available_liquidity",
+          "mobilizable_liquidity",
+          "horizon_days",
+          "total_inflows",
+          "total_outflows"
+        ],
+        "title": "OpeningSituation",
+        "description": "Situation avant placement."
+      },
+      "ProposedInvestmentItem": {
+        "properties": {
+          "instrument_id": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Instrument Id"
+          },
+          "instrument_type": {
+            "type": "string",
+            "enum": [
+              "BTA",
+              "OTA"
+            ],
+            "title": "Instrument Type"
+          },
+          "amount": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Amount",
+            "description": "Montant investi en FCFA"
+          },
+          "rate_pct": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Rate Pct",
+            "description": "Taux annuel en pourcentage (ex. 4.8)"
+          },
+          "tenor_days": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Tenor Days",
+            "description": "Durée en jours"
+          },
+          "fee_bps": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Fee Bps",
+            "default": "0"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "instrument_id",
+          "instrument_type",
+          "amount",
+          "rate_pct",
+          "tenor_days"
+        ],
+        "title": "ProposedInvestmentItem",
+        "description": "Option de placement BTA/OTA soumise à simulation."
+      },
+      "RepaymentRisk": {
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "expected_repayments": {
+            "type": "string",
+            "title": "Expected Repayments"
+          },
+          "lowest_liquidity": {
+            "type": "string",
+            "title": "Lowest Liquidity"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "tenable",
+              "warning",
+              "breach"
+            ],
+            "title": "Status"
+          },
+          "lowest_if_unpaid": {
+            "type": "string",
+            "title": "Lowest If Unpaid"
+          },
+          "lowest_if_unpaid_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Lowest If Unpaid Date"
+          },
+          "status_if_unpaid": {
+            "type": "string",
+            "enum": [
+              "tenable",
+              "warning",
+              "breach"
+            ],
+            "title": "Status If Unpaid"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity_id",
+          "expected_repayments",
+          "lowest_liquidity",
+          "status",
+          "lowest_if_unpaid",
+          "lowest_if_unpaid_date",
+          "status_if_unpaid"
+        ],
+        "title": "RepaymentRisk",
+        "description": "Ce que devient le point bas si aucun remboursement de crédit attendu n'arrive."
+      },
+      "RiskView": {
+        "properties": {
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days"
+          },
+          "single_exposure_rule": {
+            "$ref": "#/components/schemas/Rule"
+          },
+          "single_exposure_limits": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Single Exposure Limits"
+          },
+          "total_exposure": {
+            "type": "string",
+            "title": "Total Exposure"
+          },
+          "counterparties": {
+            "items": {
+              "$ref": "#/components/schemas/CounterpartyExposure"
+            },
+            "type": "array",
+            "title": "Counterparties"
+          },
+          "group_loans": {
+            "$ref": "#/components/schemas/LoanBook"
+          },
+          "entity_loans": {
+            "items": {
+              "$ref": "#/components/schemas/LoanBook"
+            },
+            "type": "array",
+            "title": "Entity Loans"
+          },
+          "repayment_risks": {
+            "items": {
+              "$ref": "#/components/schemas/RepaymentRisk"
+            },
+            "type": "array",
+            "title": "Repayment Risks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of_date",
+          "horizon_days",
+          "single_exposure_rule",
+          "single_exposure_limits",
+          "total_exposure",
+          "counterparties",
+          "group_loans",
+          "entity_loans",
+          "repayment_risks"
+        ],
+        "title": "RiskView"
+      },
+      "Rule": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "LIQUIDITY_RATIO",
+              "RESERVE_REQUIREMENT",
+              "SINGLE_EXPOSURE",
+              "LARGE_EXPOSURES",
+              "TRANSFORMATION",
+              "RISK_COVERAGE"
+            ],
+            "title": "Code"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "authority": {
+            "type": "string",
+            "enum": [
+              "COBAC",
+              "BEAC"
+            ],
+            "title": "Authority"
+          },
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          },
+          "bound": {
+            "type": "string",
+            "enum": [
+              "min",
+              "max"
+            ],
+            "title": "Bound"
+          },
+          "threshold_pct": {
+            "type": "string",
+            "title": "Threshold Pct"
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "official",
+              "secondary"
+            ],
+            "title": "Evidence"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "label",
+          "authority",
+          "reference",
+          "bound",
+          "threshold_pct",
+          "evidence",
+          "source_url"
+        ],
+        "title": "Rule"
+      },
+      "ScenarioInput": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Scenario Id"
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date",
+            "title": "As Of Date"
+          },
+          "currency": {
+            "type": "string",
+            "const": "XAF",
+            "title": "Currency",
+            "default": "XAF"
+          },
+          "available_liquidity": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Available Liquidity",
+            "description": "Liquidité disponible en FCFA"
+          },
+          "forecast_horizon_days": {
+            "type": "integer",
+            "maximum": 3650.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Forecast Horizon Days"
+          },
+          "expected_flows": {
+            "items": {
+              "$ref": "#/components/schemas/ExpectedFlowItem"
+            },
+            "type": "array",
+            "title": "Expected Flows"
+          },
+          "proposed_investments": {
+            "items": {
+              "$ref": "#/components/schemas/ProposedInvestmentItem"
+            },
+            "type": "array",
+            "title": "Proposed Investments"
+          },
+          "constraints_version": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "title": "Constraints Version"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "as_of_date",
+          "available_liquidity",
+          "forecast_horizon_days",
+          "constraints_version"
+        ],
+        "title": "ScenarioInput",
+        "description": "Contrat d'entrée standard pour une simulation de scénario (§9.1)."
+      },
+      "ScenarioResult": {
+        "properties": {
+          "scenario_id": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Scenario Id"
+          },
+          "liquidity_by_horizon": {
+            "items": {
+              "$ref": "#/components/schemas/HorizonLiquidityPoint"
+            },
+            "type": "array",
+            "title": "Liquidity By Horizon"
+          },
+          "investment_metrics": {
+            "$ref": "#/components/schemas/InvestmentMetrics"
+          },
+          "constraint_breaches": {
+            "items": {
+              "$ref": "#/components/schemas/ConstraintBreach"
+            },
+            "type": "array",
+            "title": "Constraint Breaches"
+          },
+          "assumptions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Assumptions"
+          },
+          "calculation_version": {
+            "type": "string",
+            "maxLength": 32,
+            "minLength": 1,
+            "title": "Calculation Version"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Generated At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "scenario_id",
+          "liquidity_by_horizon",
+          "investment_metrics",
+          "calculation_version",
+          "generated_at"
+        ],
+        "title": "ScenarioResult",
+        "description": "Contrat de sortie standard d'une simulation de scénario (§9.1)."
+      },
+      "SecondaryVolume": {
+        "properties": {
+          "item": {
+            "type": "string",
+            "title": "Item"
+          },
+          "latest": {
+            "$ref": "#/components/schemas/MarketObservation"
+          },
+          "previous": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MarketObservation"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "since_previous": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Since Previous"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item",
+          "latest",
+          "previous",
+          "since_previous"
+        ],
+        "title": "SecondaryVolume"
+      },
+      "StressPoint": {
+        "properties": {
+          "shock_pct": {
+            "type": "string",
+            "title": "Shock Pct"
+          },
+          "lowest_liquidity": {
+            "type": "string",
+            "title": "Lowest Liquidity"
+          },
+          "lowest_day": {
+            "type": "integer",
+            "title": "Lowest Day"
+          },
+          "below_floor": {
+            "type": "boolean",
+            "title": "Below Floor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "shock_pct",
+          "lowest_liquidity",
+          "lowest_day",
+          "below_floor"
+        ],
+        "title": "StressPoint"
+      },
+      "StressReport": {
+        "properties": {
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/StressPoint"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "max_supported_drop_pct": {
+            "type": "string",
+            "title": "Max Supported Drop Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "points",
+          "max_supported_drop_pct"
+        ],
+        "title": "StressReport"
+      },
+      "TreasurySituation": {
+        "properties": {
+          "position": {
+            "$ref": "#/components/schemas/CashPosition"
+          },
+          "instruments": {
+            "items": {
+              "$ref": "#/components/schemas/Instrument"
+            },
+            "type": "array",
+            "title": "Instruments"
+          },
+          "constraint_set": {
+            "$ref": "#/components/schemas/ConstraintSet"
+          },
+          "projection": {
+            "items": {
+              "$ref": "#/components/schemas/HorizonLiquidityPoint"
+            },
+            "type": "array",
+            "title": "Projection"
+          }
+        },
+        "type": "object",
+        "required": [
+          "position",
+          "instruments",
+          "constraint_set",
+          "projection"
+        ],
+        "title": "TreasurySituation"
+      },
       "ValidationError": {
         "properties": {
           "loc": {
@@ -189,13 +3074,6 @@
           "type": {
             "type": "string",
             "title": "Error Type"
-          },
-          "input": {
-            "title": "Input"
-          },
-          "ctx": {
-            "type": "object",
-            "title": "Context"
           }
         },
         "type": "object",
@@ -205,6 +3083,45 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "YieldCurve": {
+        "properties": {
+          "country": {
+            "type": "string",
+            "title": "Country"
+          },
+          "period_end": {
+            "type": "string",
+            "format": "date",
+            "title": "Period End"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/MarketObservation"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "slope_pct": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slope Pct"
+          }
+        },
+        "type": "object",
+        "required": [
+          "country",
+          "period_end",
+          "points",
+          "slope_pct"
+        ],
+        "title": "YieldCurve"
       }
     }
   }

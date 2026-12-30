@@ -1,0 +1,13 @@
+counterparty_id,counterparty_name,counterparty_type,country,is_synthetic
+CP-ETAT-CM,État du Cameroun,sovereign,Cameroun,true
+CP-ETAT-GA,État du Gabon,sovereign,Gabon,true
+CP-ETAT-CG,État du Congo,sovereign,Congo,true
+CP-ETAT-TD,État du Tchad,sovereign,Tchad,true
+CP-BQ-1,Banque confrère 1,bank,Cameroun,true
+CP-BQ-2,Banque confrère 2,bank,Gabon,true
+CP-ENT-1,"Entreprise 1, énergie",corporate,Cameroun,true
+CP-ENT-2,"Entreprise 2, BTP",corporate,Congo,true
+CP-ENT-3,"Entreprise 3, négoce",corporate,Cameroun,true
+CP-ENT-4,"Entreprise 4, télécoms",corporate,Gabon,true
+CP-ENT-5,"Entreprise 5, agro-industrie",corporate,Tchad,true
+CP-CLIENTS,Particuliers et petites entreprises,retail,CEMAC,true

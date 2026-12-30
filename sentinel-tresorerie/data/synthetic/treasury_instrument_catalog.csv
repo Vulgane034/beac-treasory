@@ -1,0 +1,4 @@
+instrument_id,instrument_type,issuer_country,nominal_unit,tenor_days,rate_pct,price_pct,issue_date,maturity_date,day_count_convention,fee_bps,is_synthetic
+BTA-DEMO-13S,BTA,DEMO,1000000,91,5.50,,2027-01-04,2027-04-05,ACT/360,5,true
+BTA-DEMO-52S,BTA,DEMO,1000000,364,6.50,,2027-01-04,2028-01-03,ACT/360,5,true
+OTA-DEMO-2A,OTA,DEMO,10000,731,7.50,100,2027-01-04,2029-01-04,ACT/ACT,10,true

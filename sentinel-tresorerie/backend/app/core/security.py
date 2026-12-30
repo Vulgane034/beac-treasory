@@ -1,18 +1,25 @@
 """Modèle RBAC minimal (refus par défaut) préparé pour le socle J33-J38."""
 
+from collections.abc import Callable
 from enum import StrEnum
 
 from fastapi import Depends, Header, HTTPException, status
 
 
 class Role(StrEnum):
-    """Rôles définis au cahier d'analyse fonctionnelle (§4.1)."""
+    """Rôles définis au cahier d'analyse fonctionnelle (§4.1).
+
+    DATA_ENGINEER est un rôle technique interne (ADR 0002, docs/data-governance.md)
+    réservé à l'accès aux couches bronze/silver du datalake. Il ne doit jamais être
+    accepté sur un endpoint /api/v1/* destiné aux utilisateurs métier.
+    """
 
     ADMIN = "admin"
     ANALYST = "analyst"
     VALIDATOR = "validator"
     AUDITOR = "auditor"
     ASSISTANT_RO = "assistant_ro"
+    DATA_ENGINEER = "data_engineer"
 
 
 def get_current_role(x_sentinel_role: str | None = Header(default=None)) -> Role:
@@ -35,7 +42,7 @@ def get_current_role(x_sentinel_role: str | None = Header(default=None)) -> Role
         ) from exc
 
 
-def require_roles(*allowed_roles: Role):
+def require_roles(*allowed_roles: Role) -> Callable[..., Role]:
     """Construit une dépendance FastAPI vérifiant l'appartenance aux rôles autorisés."""
 
     def _dependency(role: Role = Depends(get_current_role)) -> Role:

@@ -1,0 +1,5 @@
+position_id,entity_id,as_of_date,currency,available_liquidity,mobilizable_liquidity,source_dataset,is_synthetic
+POS-20270104,BQ-A,2027-01-04,XAF,10000000000,8000000000,synthetic_treasury_v1_20270104,true
+POS-20270104-B,BQ-B,2027-01-04,XAF,28000000000,22000000000,synthetic_treasury_v1_20270104-B,true
+POS-20270104-C,BQ-C,2027-01-04,XAF,6500000000,5000000000,synthetic_treasury_v1_20270104-C,true
+POS-20270104-D,BQ-D,2027-01-04,XAF,4000000000,3000000000,synthetic_treasury_v1_20270104-D,true

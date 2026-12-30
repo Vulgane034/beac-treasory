@@ -66,7 +66,9 @@ class DocumentSource(Base):
     url: Mapped[str | None] = mapped_column(String)
     chemin_fichier: Mapped[str] = mapped_column(String, nullable=False)
     md5: Mapped[str] = mapped_column(String(32), unique=True, nullable=False)
-    date_collecte: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    date_collecte: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
     type_document: Mapped[str] = mapped_column(String(50), nullable=False)
     source: Mapped[SourceDocument] = mapped_column(nullable=False)
     metadonnees: Mapped[dict | None] = mapped_column(JSONB)
@@ -108,18 +110,23 @@ class Adjudication(Base):
     confidence_score: Mapped[Decimal | None] = mapped_column(Numeric(4, 3))
     extraction_method: Mapped[MethodeExtraction | None] = mapped_column()
     document_source_annonce_id: Mapped[int | None] = mapped_column(ForeignKey("document_source.id"))
-    document_source_resultat_id: Mapped[int | None] = mapped_column(ForeignKey("document_source.id"))
+    document_source_resultat_id: Mapped[int | None] = mapped_column(
+        ForeignKey("document_source.id")
+    )
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
-    previsions: Mapped[list["Prevision"]] = relationship(back_populates="adjudication")
+    previsions: Mapped[list[Prevision]] = relationship(back_populates="adjudication")
 
     __table_args__ = (
         UniqueConstraint("emetteur_id", "instrument", "maturite_jours", "date_adjudication"),
         CheckConstraint("date_reglement IS NULL OR date_reglement >= date_adjudication"),
         CheckConstraint("date_echeance IS NULL OR date_echeance > date_adjudication"),
-        CheckConstraint("montant_servi IS NULL OR total_offres IS NULL OR montant_servi <= total_offres"),
         CheckConstraint(
-            "taux_marginal IS NULL OR taux_moyen_pondere IS NULL OR taux_marginal >= taux_moyen_pondere"
+            "montant_servi IS NULL OR total_offres IS NULL OR montant_servi <= total_offres"
+        ),
+        CheckConstraint(
+            "taux_marginal IS NULL OR taux_moyen_pondere IS NULL "
+            "OR taux_marginal >= taux_moyen_pondere"
         ),
     )
 

@@ -61,6 +61,24 @@ sentinel-treasury/
 └── .github/workflows/              # CI (lint, typage, tests Python & Frontend)
 ```
 
+## Voir la démonstration sur son poste
+
+Il faut Python 3.12 ou 3.13 et Node.js 22. Ni Docker ni PostgreSQL : le jeu fictif est chargé
+dans une base temporaire, effacée à l'arrêt. Sous Windows, dans PowerShell, à la racine du projet :
+
+```powershell
+# Une seule fois
+py -m venv .venv
+.venv\Scripts\python -m pip install -r requirements-api.txt pandas==3.0.5 pandera==0.36.0
+cd frontend; npm ci; npm run build; cd ..
+
+# À chaque démonstration
+.venv\Scripts\python -m scripts.demo
+```
+
+Ouvrir ensuite <http://localhost:8000>. Sous Linux ou macOS, remplacer `py` par `python3` et
+`.venv\Scripts\python` par `.venv/bin/python`.
+
 ## Démarrage rapide (environnement local)
 
 ```bash
