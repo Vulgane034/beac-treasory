@@ -21,6 +21,7 @@ until docker compose exec -T postgres pg_isready -U "${POSTGRES_USER:-sentinel}"
 done
 
 echo "== Initialisation de la base =="
+alembic upgrade head
 python -m pipeline.chargement.init_db
 
 echo "Prêt. 'docker compose --profile phase3 up -d' active ChromaDB/Ollama (phase RAG optionnelle)."

@@ -7,7 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
-from backend.app.api.schemas import ScenarioInput, ScenarioResult
+from backend.app.api.schemas import InvestmentMetrics, ScenarioInput, ScenarioResult
 from backend.app.main import create_app
 
 
@@ -76,13 +76,13 @@ def test_scenario_result_contract_valid() -> None:
     result = ScenarioResult(
         scenario_id="SCN-DEMO-001",
         liquidity_by_horizon=[],
-        investment_metrics={
-            "total_invested": Decimal("0"),
-            "weighted_gross_yield_pct": Decimal("0"),
-            "weighted_net_yield_pct": Decimal("0"),
-            "total_fees": Decimal("0"),
-            "residual_liquidity_end_of_horizon": Decimal("3500000000"),
-        },
+        investment_metrics=InvestmentMetrics(
+            total_invested=Decimal("0"),
+            weighted_gross_yield_pct=Decimal("0"),
+            weighted_net_yield_pct=Decimal("0"),
+            total_fees=Decimal("0"),
+            residual_liquidity_end_of_horizon=Decimal("3500000000"),
+        ),
         constraint_breaches=[],
         assumptions=["HYPOTHESE_DEMO : aucune opération réelle"],
         calculation_version="0.1.0",

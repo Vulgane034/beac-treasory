@@ -1,0 +1,36 @@
+# Données sensibles / volumineuses — ne pas versionner tel quel
+data/raw/*
+!data/raw/.gitkeep
+
+# Datalake local (généré par pipeline/lake)
+data/lake/
+
+# Dossier négociation personnel : jamais poussé vers un remote partagé avec CCA
+# (reste suivi en local par git, exclusion à appliquer au niveau du remote/branche)
+
+# Node
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+# Env / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db

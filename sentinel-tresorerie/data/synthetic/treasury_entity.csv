@@ -1,0 +1,5 @@
+entity_id,entity_name,country,is_synthetic
+BQ-A,Banque A,Cameroun,true
+BQ-B,Banque B,Gabon,true
+BQ-C,Banque C,Congo,true
+BQ-D,Banque D,Tchad,true

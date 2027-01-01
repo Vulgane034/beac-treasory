@@ -6,21 +6,27 @@ Revises:
 Create Date: 2026-12-02
 """
 
-from typing import Sequence, Union
+from collections.abc import Sequence
 
 import sqlalchemy as sa
 from alembic import op
-from sqlalchemy.dialects.postgresql import JSONB
+from sqlalchemy.dialects.postgresql import ENUM, JSONB
 
 revision: str = "0001"
-down_revision: Union[str, None] = None
-branch_labels: Union[Sequence[str], None] = None
-depends_on: Union[Sequence[str], None] = None
+down_revision: str | None = None
+branch_labels: Sequence[str] | None = None
+depends_on: Sequence[str] | None = None
 
-statut_donnee = sa.Enum("officielle", "non_officielle", "reconstruite", name="statut_donnee")
-niveau_alerte = sa.Enum("info", "attention", "critique", name="niveau_alerte")
-source_document = sa.Enum("beac", "tresor_national", "presse", "manuel", name="source_document")
-methode_extraction = sa.Enum("regex", "llm", "manuel", name="methode_extraction")
+# create_type=False : les types sont créés explicitement dans upgrade() ; sans cela,
+# op.create_table les recrée et PostgreSQL échoue (DuplicateObject).
+statut_donnee = ENUM(
+    "officielle", "non_officielle", "reconstruite", name="statut_donnee", create_type=False
+)
+niveau_alerte = ENUM("info", "attention", "critique", name="niveau_alerte", create_type=False)
+source_document = ENUM(
+    "beac", "tresor_national", "presse", "manuel", name="source_document", create_type=False
+)
+methode_extraction = ENUM("regex", "llm", "manuel", name="methode_extraction", create_type=False)
 
 
 def upgrade() -> None:
@@ -84,7 +90,10 @@ def upgrade() -> None:
         sa.Column("document_source_resultat_id", sa.Integer, sa.ForeignKey("document_source.id")),
         sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.func.now()),
         sa.UniqueConstraint(
-            "emetteur_id", "instrument", "maturite_jours", "date_adjudication",
+            "emetteur_id",
+            "instrument",
+            "maturite_jours",
+            "date_adjudication",
             name="adjudication_unique_evenement",
         ),
         sa.CheckConstraint(
@@ -100,7 +109,8 @@ def upgrade() -> None:
             name="ck_adjudication_montant_servi",
         ),
         sa.CheckConstraint(
-            "taux_marginal IS NULL OR taux_moyen_pondere IS NULL OR taux_marginal >= taux_moyen_pondere",
+            "taux_marginal IS NULL OR taux_moyen_pondere IS NULL "
+            "OR taux_marginal >= taux_moyen_pondere",
             name="ck_adjudication_taux_marginal",
         ),
     )
